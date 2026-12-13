@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.env
+
+# Downloaded data and local databases (use scripts/download_cord.py)
+data/cord/
+data/*.db
+results/raw/
+mlruns/
+mlartifacts/
+mlflow.db

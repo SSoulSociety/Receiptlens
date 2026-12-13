@@ -1,0 +1,14 @@
+flowchart LR
+    A[Receipt photo<br/>Streamlit / CLI] --> B[Input checks<br/>file type, size, empty]
+    B --> C[Docling<br/>OCR + layout + tables]
+    C --> D[Markdown text<br/>of the receipt]
+    D --> E[LangChain prompt<br/>+ Ollama LLM<br/>qwen2.5]
+    E --> F[Pydantic schema<br/>Receipt, Item]
+    F --> G{Sum check<br/>items = subtotal?}
+    G -->|OK| H[(SQLite)]
+    G -->|Mismatch| I[Needs review<br/>flag]
+    I --> H
+    H --> J[Streamlit<br/>spending dashboard]
+
+    A -.->|ablation| K[Ollama vision model<br/>qwen2.5vl] -.-> F
+    L[Tesseract + regex<br/>baseline] -.-> F
