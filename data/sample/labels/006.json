@@ -1,0 +1,50 @@
+{
+  "image": "006.png",
+  "cord_gt_parse": {
+    "menu": [
+      {
+        "nm": "POTATO SAUSAGE BREAD",
+        "cnt": "1",
+        "price": "19,000"
+      },
+      {
+        "nm": "OREO GREEN TEA SPREAD",
+        "cnt": "1",
+        "price": "52,000"
+      },
+      {
+        "nm": "WHITE CHOCO BANANA SPREAD",
+        "cnt": "1",
+        "price": "52,000"
+      }
+    ],
+    "total": {
+      "total_price": "123,000",
+      "creditcardprice": "123,000"
+    }
+  },
+  "receipt": {
+    "items": [
+      {
+        "name": "POTATO SAUSAGE BREAD",
+        "quantity": 1.0,
+        "price": 19000.0
+      },
+      {
+        "name": "OREO GREEN TEA SPREAD",
+        "quantity": 1.0,
+        "price": 52000.0
+      },
+      {
+        "name": "WHITE CHOCO BANANA SPREAD",
+        "quantity": 1.0,
+        "price": 52000.0
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service": null,
+    "discount": null,
+    "total": 123000.0
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "summary": {
+    "run": "docling_sample_qwen2.5-7b_dev",
+    "method": "docling",
+    "model": "qwen2.5:7b",
+    "split": "sample",
+    "n": 10,
+    "field_f1": 0.5263,
+    "field_precision": 0.625,
+    "field_recall": 0.4545,
+    "item_f1": 0.5714,
+    "total_accuracy": 0.5,
+    "valid_output_rate": 1.0,
+    "flag_precision": 0.8571,
+    "flag_recall": 1.0,
+    "latency_median_s": 13.21,
+    "latency_p95_s": 25.08
+  },
+  "receipts": [
+    {
+      "id": "000",
+      "error": null,
+      "field_f1": 0.7058823529411764,
+      "total_ok": true,
+      "flagged": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "ocr_s": 24.63154490001034,
+        "llm_s": 8.030787199997576,
+        "total_s": 32.68302470000344
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "PEAL GANACHE",
+            "quantity": null,
+            "price": 16500.0
+          },
+          {
+            "name": "Egg TART",
+            "quantity": null,
+            "price": 13000.0
+          },
+          {
+            "name": "PIZZa TOAST",
+            "quantity": null,
+            "price": 16000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 45500.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "REAL GANACHE",
+            "quantity": 1.0,
+            "price": 16500.0
+          },
+          {
+            "name": "EGG TART",
+            "quantity": 1.0,
+            "price": 13000.0
+          },
+          {
+            "name": "PIZZA TOAST",
+            "quantity": 1.0,
+            "price": 16000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 45500.0
+      }
+    },
+    {
+      "id": "001",
+      "error": null,
+      "field_f1": 0.8571428571428571,
+      "total_ok": true,
+      "flagged": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "ocr_s": 9.255443900008686,
+        "llm_s": 6.396438800002215,
+        "total_s": 15.654720599995926
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Kopi Susu Kolonel",
+            "quantity": null,
+            "price": 23000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 23000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kopi Susu Kolonel",
+            "quantity": 1.0,
+            "price": 23000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 23000.0
+      }
+    },
+    {
+      "id": "002",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "real_error": true,
+      "problems": [
+        "Items add up to 68,181.00, but the subtotal is 20,000.00.",
+        "Subtotal + tax + service - discount = 20,000.00, but the total is 100,000.00."
+      ],
+      "timings": {
+        "ocr_s": 2.520608099992387,
+        "llm_s": 7.544249600003241,
+        "total_s": 10.068327399989357
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "S-Ova It ine",
+            "quantity": null,
+            "price": 50000.0
+          },
+          {
+            "name": "PBI",
+            "quantity": null,
+            "price": 18181.0
+          }
+        ],
+        "subtotal": 20000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 100000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "S-Ovaltine 50%",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": 18181.0,
+        "tax": 1818.0,
+        "service": null,
+        "discount": null,
+        "total": 20000.0
+      }
+    },
+    {
+      "id": "003",
+      "error": null,
+      "field_f1": 0.4,
+      "total_ok": true,
+      "flagged": true,
+      "real_error": false,
+      "problems": [
+        "Items add up to 28,000.00, but the subtotal is 28,400.00.",
+        "Subtotal + tax + service - discount = 28,400.00, but the total is 28,000.00."
+      ],
+      "timings": {
+        "ocr_s": 5.845419499994023,
+        "llm_s": 6.674520100001246,
+        "total_s": 12.541123000002699
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "M-Carame| Black Tea",
+            "quantity": null,
+            "price": 28000.0
+          }
+        ],
+        "subtotal": 28400.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 28000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "M-Caramel Black Tea",
+            "quantity": 1.0,
+            "price": 28000.0
+          }
+        ],
+        "subtotal": 28000.0,
+        "tax": 0.0,
+        "service": null,
+        "discount": null,
+        "total": 28000.0
+      }
+    },
+    {
+      "id": "004",
+      "error": null,
+      "field_f1": 0.5,
+      "total_ok": false,
+      "flagged": true,
+      "real_error": true,
+      "problems": [
+        "Items add up to 41,000.00, but the total is 5,000,041.00."
+      ],
+      "timings": {
+        "ocr_s": 6.307970099995146,
+        "llm_s": 6.485268999997061,
+        "total_s": 12.79729430002044
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "BBQ Chicken",
+            "quantity": null,
+            "price": 41000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 5000041.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BBQ Chicken",
+            "quantity": 1.0,
+            "price": 41000.0
+          }
+        ],
+        "subtotal": 41000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 41000.0
+      }
+    },
+    {
+      "id": "005",
+      "error": null,
+      "field_f1": 0.2222222222222222,
+      "total_ok": false,
+      "flagged": true,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "Subtotal + tax + service - discount = 8,002.00, but the total is 10,300.05."
+      ],
+      "timings": {
+        "ocr_s": 6.6763810999982525,
+        "llm_s": 5.663734699977795,
+        "total_s": 12.344167000002926
+      },
+      "pred": {
+        "items": [],
+        "subtotal": 7275.0,
+        "tax": 727.0,
+        "service": null,
+        "discount": null,
+        "total": 10300.05
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "LE MINERAL",
+            "quantity": 1.0,
+            "price": 8000.0
+          }
+        ],
+        "subtotal": 7273.0,
+        "tax": 727.0,
+        "service": null,
+        "discount": null,
+        "total": 8000.0
+      }
+    },
+    {
+      "id": "006",
+      "error": null,
+      "field_f1": 0.7058823529411764,
+      "total_ok": false,
+      "flagged": true,
+      "real_error": true,
+      "problems": [
+        "Items add up to 123,000.00, but the total is 1,230.00."
+      ],
+      "timings": {
+        "ocr_s": 6.672525200003292,
+        "llm_s": 8.08235589999822,
+        "total_s": 14.763974600005895
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Potato Sausage Bread",
+            "quantity": null,
+            "price": 19000.0
+          },
+          {
+            "name": "Oreo Green Tea Spread",
+            "quantity": null,
+            "price": 52000.0
+          },
+          {
+            "name": "White Choco Banana Spread",
+            "quantity": null,
+            "price": 52000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 1230.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "POTATO SAUSAGE BREAD",
+            "quantity": 1.0,
+            "price": 19000.0
+          },
+          {
+            "name": "OREO GREEN TEA SPREAD",
+            "quantity": 1.0,
+            "price": 52000.0
+          },
+          {
+            "name": "WHITE CHOCO BANANA SPREAD",
+            "quantity": 1.0,
+            "price": 52000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 123000.0
+      }
+    },
+    {
+      "id": "007",
+      "error": null,
+      "field_f1": 0.5454545454545454,
+      "total_ok": false,
+      "flagged": true,
+      "real_error": true,
+      "problems": [
+        "Items add up to 63,636.00, but the total is 59.50."
+      ],
+      "timings": {
+        "ocr_s": 6.671328299999004,
+        "llm_s": 6.851477599993814,
+        "total_s": 13.525451900000917
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Choco Devil",
+            "quantity": null,
+            "price": 63636.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": 9545.0,
+        "total": 59.5005
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Choco Devil",
+            "quantity": 4.0,
+            "price": 63636.0
+          }
+        ],
+        "subtotal": 63636.0,
+        "tax": 5409.0,
+        "service": null,
+        "discount": 9545.0,
+        "total": 59500.0
+      }
+    },
+    {
+      "id": "008",
+      "error": null,
+      "field_f1": 0.5,
+      "total_ok": true,
+      "flagged": true,
+      "real_error": true,
+      "problems": [
+        "Items add up to 70,000.00, but the subtotal is 11,700.00."
+      ],
+      "timings": {
+        "ocr_s": 7.031107300019357,
+        "llm_s": 8.755316700000549,
+        "total_s": 15.7897740000044
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "3X",
+            "quantity": null,
+            "price": 46500.0
+          },
+          {
+            "name": "TAlAH UNGU",
+            "quantity": null,
+            "price": 19500.0
+          },
+          {
+            "name": "MIKA KECIL",
+            "quantity": null,
+            "price": 4000.0
+          }
+        ],
+        "subtotal": 11700.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 11700.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TALAM UNGU",
+            "quantity": 3.0,
+            "price": 19500.0
+          },
+          {
+            "name": "MIKA KECIL",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": 11700.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 11700.0
+      }
+    },
+    {
+      "id": "009",
+      "error": null,
+      "field_f1": 0.8571428571428571,
+      "total_ok": true,
+      "flagged": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "ocr_s": 6.7180913999909535,
+        "llm_s": 6.176448699989123,
+        "total_s": 12.898375699995086
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Tahu Ikan Oma Giok",
+            "quantity": null,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 20000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Tahu Ikan Oma Giok",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 20000.0
+      }
+    }
+  ]
+}

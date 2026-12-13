@@ -1,0 +1,29 @@
+{
+  "image": "001.png",
+  "cord_gt_parse": {
+    "menu": {
+      "nm": "Kopi Susu Kolonel",
+      "cnt": "1",
+      "price": "23.000"
+    },
+    "total": {
+      "total_price": "23.000",
+      "cashprice": "50.000",
+      "changeprice": "27.000"
+    }
+  },
+  "receipt": {
+    "items": [
+      {
+        "name": "Kopi Susu Kolonel",
+        "quantity": 1.0,
+        "price": 23000.0
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service": null,
+    "discount": null,
+    "total": 23000.0
+  }
+}

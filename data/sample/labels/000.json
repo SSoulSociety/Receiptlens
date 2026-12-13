@@ -1,0 +1,51 @@
+{
+  "image": "000.png",
+  "cord_gt_parse": {
+    "menu": [
+      {
+        "nm": "REAL GANACHE",
+        "cnt": "1",
+        "price": "16,500"
+      },
+      {
+        "nm": "EGG TART",
+        "cnt": "1",
+        "price": "13,000"
+      },
+      {
+        "nm": "PIZZA TOAST",
+        "cnt": "1",
+        "price": "16,000"
+      }
+    ],
+    "total": {
+      "total_price": "45,500",
+      "cashprice": "50,000",
+      "changeprice": "4,500"
+    }
+  },
+  "receipt": {
+    "items": [
+      {
+        "name": "REAL GANACHE",
+        "quantity": 1.0,
+        "price": 16500.0
+      },
+      {
+        "name": "EGG TART",
+        "quantity": 1.0,
+        "price": 13000.0
+      },
+      {
+        "name": "PIZZA TOAST",
+        "quantity": 1.0,
+        "price": 16000.0
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service": null,
+    "discount": null,
+    "total": 45500.0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "image": "009.png",
+  "cord_gt_parse": {
+    "menu": {
+      "nm": "Tahu Ikan Oma Giok",
+      "cnt": "1",
+      "price": "20,000"
+    },
+    "total": {
+      "total_price": "20,000",
+      "cashprice": "20,000",
+      "changeprice": "0"
+    }
+  },
+  "receipt": {
+    "items": [
+      {
+        "name": "Tahu Ikan Oma Giok",
+        "quantity": 1.0,
+        "price": 20000.0
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service": null,
+    "discount": null,
+    "total": 20000.0
+  }
+}

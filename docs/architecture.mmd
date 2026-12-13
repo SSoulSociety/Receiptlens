@@ -1,0 +1,19 @@
+flowchart LR
+    A[Receipt photo<br/>Streamlit / CLI] --> B[Input checks<br/>type, size, empty,<br/>valid image]
+    B --> C[Docling<br/>EasyOCR + layout<br/>cells with positions]
+    C --> D[Rebuild receipt lines<br/>from word positions]
+    B --> E
+    D --> E[LangChain + Ollama<br/>gemma3:4b vision model<br/>image + OCR text]
+    E --> F[Pydantic schema<br/>RawReceipt]
+    D -.->|rules fill empty<br/>subtotal / tax / total| F
+    F --> G[Normalise numbers<br/>'75.000' -> 75000]
+    G --> H{Sum check<br/>items = subtotal,<br/>subtotal + tax = total}
+    H -->|mismatch| R[Repair: show problems<br/>to the model once]
+    R --> H
+    H -->|OK| S[(SQLite)]
+    H -->|still wrong| N[Needs review flag] --> S
+    S --> J[Streamlit<br/>spending dashboard]
+
+    subgraph Evaluation
+        X[CORD v2 test split<br/>100 receipts] --> Y[evaluate.py<br/>F1, total accuracy,<br/>latency] --> Z[MLflow]
+    end

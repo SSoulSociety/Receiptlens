@@ -1,0 +1,35 @@
+{
+  "image": "002.png",
+  "cord_gt_parse": {
+    "menu": {
+      "nm": "S-Ovaltine 50%",
+      "unitprice": "20,000",
+      "cnt": "1",
+      "price": "20,000",
+      "vatyn": "10% Tax Included"
+    },
+    "sub_total": {
+      "subtotal_price": "18,181",
+      "tax_price": "1,818"
+    },
+    "total": {
+      "total_price": "20,000",
+      "cashprice": "100,000",
+      "changeprice": "80,000"
+    }
+  },
+  "receipt": {
+    "items": [
+      {
+        "name": "S-Ovaltine 50%",
+        "quantity": 1.0,
+        "price": 20000.0
+      }
+    ],
+    "subtotal": 18181.0,
+    "tax": 1818.0,
+    "service": null,
+    "discount": null,
+    "total": 20000.0
+  }
+}

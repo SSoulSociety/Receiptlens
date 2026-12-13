@@ -1,0 +1,38 @@
+{
+  "image": "004.png",
+  "cord_gt_parse": {
+    "menu": {
+      "nm": "BBQ Chicken",
+      "cnt": "1",
+      "price": "41,000",
+      "sub": {
+        "nm": "Sedang",
+        "cnt": "1",
+        "price": "0"
+      }
+    },
+    "sub_total": {
+      "subtotal_price": "41,000"
+    },
+    "total": {
+      "total_price": "41,000",
+      "cashprice": "50.000",
+      "changeprice": ":9,000",
+      "menuqty_cnt": "1"
+    }
+  },
+  "receipt": {
+    "items": [
+      {
+        "name": "BBQ Chicken",
+        "quantity": 1.0,
+        "price": 41000.0
+      }
+    ],
+    "subtotal": 41000.0,
+    "tax": null,
+    "service": null,
+    "discount": null,
+    "total": 41000.0
+  }
+}

@@ -1,0 +1,5159 @@
+{
+  "summary": {
+    "run": "baseline_test_tesseract_final",
+    "method": "baseline",
+    "model": "tesseract",
+    "split": "test",
+    "n": 100,
+    "field_f1": 0.2072,
+    "field_precision": 0.45,
+    "field_recall": 0.1346,
+    "item_f1": 0.2054,
+    "total_accuracy": 0.14,
+    "valid_output_rate": 0.75,
+    "repair": false,
+    "repaired_receipts": 0,
+    "flag_precision": 0.9895,
+    "flag_recall": 0.9895,
+    "latency_median_s": 0.32,
+    "latency_p95_s": 1.37
+  },
+  "receipts": [
+    {
+      "id": "000",
+      "error": null,
+      "field_f1": 0.4,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "ocr_s": 2.3189331999747083,
+        "total_s": 2.342885300051421
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "= EDC CINB NIAGA No: xx7730",
+            "quantity": null,
+            "price": 60000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 60000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "-TICKET CP",
+            "quantity": 2.0,
+            "price": 60000.0
+          }
+        ],
+        "subtotal": 60000.0,
+        "tax": 5455.0,
+        "service": null,
+        "discount": 60000.0,
+        "total": 60000.0
+      }
+    },
+    {
+      "id": "001",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2060539999511093
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "J.STB PROMO",
+            "quantity": null,
+            "price": 17500.0
+          },
+          {
+            "name": "Y.B.BAT",
+            "quantity": null,
+            "price": 46000.0
+          },
+          {
+            "name": "Y.BASO PROM",
+            "quantity": null,
+            "price": 27500.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 91000.0
+      }
+    },
+    {
+      "id": "002",
+      "error": null,
+      "field_f1": 0.3333333333333333,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 56,000.00, but the total is 28,000.00."
+      ],
+      "timings": {
+        "ocr_s": 0.28877689997898415,
+        "total_s": 0.29244910000124946
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Ibe MT CL)",
+            "quantity": null,
+            "price": 24000.0
+          },
+          {
+            "name": "WONUT JELLY CL)",
+            "quantity": null,
+            "price": 4000.0
+          },
+          {
+            "name": "SUB TUT",
+            "quantity": null,
+            "price": 28000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 28000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "JASMINE MT ( L )",
+            "quantity": 1.0,
+            "price": 24000.0
+          }
+        ],
+        "subtotal": 28000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 28000.0
+      }
+    },
+    {
+      "id": "003",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2921683000167832,
+        "total_s": 0.2946019000373781
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "DONAT GULA",
+            "quantity": 1.0,
+            "price": 11000.0
+          }
+        ],
+        "subtotal": 11000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 11000.0
+      }
+    },
+    {
+      "id": "004",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.25177289999555796
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "ICE BLACKCOFFE",
+            "quantity": 2.0,
+            "price": 82000.0
+          },
+          {
+            "name": "AVOCADO COFFEE",
+            "quantity": 1.0,
+            "price": 61000.0
+          },
+          {
+            "name": "CHIKEN KATSU FF",
+            "quantity": 1.0,
+            "price": 51000.0
+          }
+        ],
+        "subtotal": 194000.0,
+        "tax": null,
+        "service": null,
+        "discount": 19400.0,
+        "total": 174600.0
+      }
+    },
+    {
+      "id": "005",
+      "error": null,
+      "field_f1": 0.42857142857142855,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 59,183.00, but the total is 31,000.00."
+      ],
+      "timings": {
+        "ocr_s": 1.1104162999545224,
+        "total_s": 1.117259600025136
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "TRAD KY TOAST CARTE",
+            "quantity": null,
+            "price": 28182.0
+          },
+          {
+            "name": "ITEMS",
+            "quantity": null,
+            "price": 1.0
+          },
+          {
+            "name": "SUBTTL",
+            "quantity": null,
+            "price": 28182.0
+          },
+          {
+            "name": "PB-1 10%",
+            "quantity": null,
+            "price": 2818.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 31000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TRAD KY TOAST CARTE",
+            "quantity": null,
+            "price": 28182.0
+          }
+        ],
+        "subtotal": 28182.0,
+        "tax": 2818.0,
+        "service": null,
+        "discount": null,
+        "total": 31000.0
+      }
+    },
+    {
+      "id": "006",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 54,000.00, but the total is 0.00."
+      ],
+      "timings": {
+        "ocr_s": 0.32633390004048124,
+        "total_s": 0.33021640003426
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "2ASH",
+            "quantity": null,
+            "price": 50000.0
+          },
+          {
+            "name": "CHANCE",
+            "quantity": null,
+            "price": 4000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 0.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "EGG TART",
+            "quantity": 1.0,
+            "price": 13000.0
+          },
+          {
+            "name": "CHOCO CUS ARD PASTRY",
+            "quantity": 2.0,
+            "price": 24000.0
+          },
+          {
+            "name": "REDBEAN BREAD",
+            "quantity": 1.0,
+            "price": 9000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 46000.0
+      }
+    },
+    {
+      "id": "007",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.17324350000126287
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kupon 15",
+            "quantity": null,
+            "price": 100000.0
+          }
+        ],
+        "subtotal": 100909.0,
+        "tax": 10091.0,
+        "service": null,
+        "discount": null,
+        "total": 111000.0
+      }
+    },
+    {
+      "id": "008",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.24298159999307245
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[REG] BLACK SAKURA",
+            "quantity": 1.0,
+            "price": 45455.0
+          }
+        ],
+        "subtotal": 45455.0,
+        "tax": 4545.0,
+        "service": null,
+        "discount": null,
+        "total": 50000.0
+      }
+    },
+    {
+      "id": "009",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.18390160001581535,
+        "total_s": 0.1858504000119865
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Bumbu Kaldu Ayam 1",
+            "quantity": null,
+            "price": 36000.0
+          }
+        ],
+        "subtotal": 36000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "010",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.23778640001546592,
+        "total_s": 0.24021650000941008
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CINNAMON SUGAR",
+            "quantity": 1.0,
+            "price": 17000.0
+          }
+        ],
+        "subtotal": 17000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 17000.0
+      }
+    },
+    {
+      "id": "011",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.16877869999734685
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BANABERRY FRESH CREAM CAK",
+            "quantity": 1.0,
+            "price": 230000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 230000.0
+      }
+    },
+    {
+      "id": "012",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.17026980000082403
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BLUS WANITA",
+            "quantity": 1.0,
+            "price": null
+          },
+          {
+            "name": "SHOPPING BAG",
+            "quantity": 1.0,
+            "price": null
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 120000.0
+      }
+    },
+    {
+      "id": "013",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2644360000267625
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BASO KUAH",
+            "quantity": 1.0,
+            "price": 43636.0
+          },
+          {
+            "name": "A.MINERAL GELAS",
+            "quantity": 1.0,
+            "price": 3000.0
+          }
+        ],
+        "subtotal": 4663646636.0,
+        "tax": 4664.0,
+        "service": null,
+        "discount": null,
+        "total": 51300.0
+      }
+    },
+    {
+      "id": "014",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.9235322999884374,
+        "total_s": 0.928537999978289
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "RedVelvet Cheese Slc",
+            "quantity": 1.0,
+            "price": 38000.0
+          },
+          {
+            "name": "Chicken Baked Rice",
+            "quantity": 1.0,
+            "price": 55000.0
+          },
+          {
+            "name": "Fish n Chips",
+            "quantity": 1.0,
+            "price": 65000.0
+          },
+          {
+            "name": "Mushroom Soup",
+            "quantity": 1.0,
+            "price": 35000.0
+          },
+          {
+            "name": "Chamomile",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Iced Tea",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": 238000.0,
+        "tax": 25585.0,
+        "service": 17850.0,
+        "discount": null,
+        "total": 281435.0
+      }
+    },
+    {
+      "id": "015",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.16513909999048337
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Lemon Tea (L)",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Caramel Small",
+            "quantity": 1.0,
+            "price": 38000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 63000.0
+      }
+    },
+    {
+      "id": "016",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3215652999933809,
+        "total_s": 0.32515689998399466
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[LG] BLACK SAKURA",
+            "quantity": 1.0,
+            "price": 59091.0
+          },
+          {
+            "name": "IVINERAL WATER (bundling) 5k",
+            "quantity": 1.0,
+            "price": 4545.0
+          }
+        ],
+        "subtotal": 63636.0,
+        "tax": 6364.0,
+        "service": null,
+        "discount": null,
+        "total": 70000.0
+      }
+    },
+    {
+      "id": "017",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.29673170001478866,
+        "total_s": 0.299462599970866
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Goblin's Mace",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Mozarella Hot Dog",
+            "quantity": 2.0,
+            "price": 38000.0
+          },
+          {
+            "name": "Chili Pepper Croquette",
+            "quantity": 1.0,
+            "price": 14000.0
+          },
+          {
+            "name": "Cheese Croquette",
+            "quantity": 1.0,
+            "price": 14000.0
+          },
+          {
+            "name": "Plastik Amook",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "Plastik Putih Take Away",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": 91000.0,
+        "tax": null,
+        "service": null,
+        "discount": 0.0,
+        "total": 91000.0
+      }
+    },
+    {
+      "id": "018",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.16767649998655543,
+        "total_s": 0.16979349998291582
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Propolis Cair",
+            "quantity": 1.0,
+            "price": 156000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 156000.0
+      }
+    },
+    {
+      "id": "019",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.16700560000026599,
+        "total_s": 0.16886899998644367
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "AMBUSH DBL CHS",
+            "quantity": 4.0,
+            "price": 60000.0
+          },
+          {
+            "name": "AMBUSH CHS BUR",
+            "quantity": 10.0,
+            "price": 100000.0
+          }
+        ],
+        "subtotal": 160000.0,
+        "tax": 16000.0,
+        "service": null,
+        "discount": null,
+        "total": 176000.0
+      }
+    },
+    {
+      "id": "020",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.27234590001171455
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "cashew nuts chkn",
+            "quantity": 1.0,
+            "price": 64500.0
+          },
+          {
+            "name": "garlic pepper beef",
+            "quantity": 1.0,
+            "price": 79500.0
+          },
+          {
+            "name": "red curry beef",
+            "quantity": 1.0,
+            "price": 69500.0
+          },
+          {
+            "name": "phad thai",
+            "quantity": 1.0,
+            "price": 64500.0
+          },
+          {
+            "name": "steamed rice",
+            "quantity": 4.0,
+            "price": 47600.0
+          }
+        ],
+        "subtotal": 325600.0,
+        "tax": 34351.0,
+        "service": 17908.0,
+        "discount": null,
+        "total": 377859.0
+      }
+    },
+    {
+      "id": "021",
+      "error": null,
+      "field_f1": 0.5,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.35252420004690066,
+        "total_s": 0.35530409996863455
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "1) 35.000 Rp",
+            "quantity": null,
+            "price": 35000.0
+          },
+          {
+            "name": "3.000 Rr",
+            "quantity": 1.0,
+            "price": 3000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "NASI GOR SFD TLR",
+            "quantity": 1.0,
+            "price": 35000.0
+          },
+          {
+            "name": "ES TEH TAWAR",
+            "quantity": 1.0,
+            "price": 3000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 38000.0
+      }
+    },
+    {
+      "id": "022",
+      "error": null,
+      "field_f1": 0.7142857142857143,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 40,000.00, but the total is 0.00."
+      ],
+      "timings": {
+        "ocr_s": 0.30443710001418367,
+        "total_s": 0.3068527999566868
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "[MD] SOFT STEAMED CHEESEC",
+            "quantity": 2.0,
+            "price": 20000.0
+          },
+          {
+            "name": "[MD] SOFT STEAMED CHOCCCA",
+            "quantity": 2.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 0.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[MD] SOFT STEAMED CHEESEC",
+            "quantity": 2.0,
+            "price": 20000.0
+          },
+          {
+            "name": "[MD] SOFT STEAMED CHOCOCA",
+            "quantity": 2.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "023",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.27706710004713386,
+        "total_s": 0.28016939997905865
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TWIST DONUT",
+            "quantity": 6.0,
+            "price": 54000.0
+          },
+          {
+            "name": "REDBEAN BREAD",
+            "quantity": 1.0,
+            "price": 9000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 63000.0
+      }
+    },
+    {
+      "id": "024",
+      "error": null,
+      "field_f1": 0.18181818181818182,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found."
+      ],
+      "timings": {
+        "ocr_s": 0.17797700001392514,
+        "total_s": 0.18033980001928285
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 118000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "5001-Corn Flakes Cookies",
+            "quantity": 1.0,
+            "price": 56000.0
+          },
+          {
+            "name": "5003-Chokoreto Cookies",
+            "quantity": 1.0,
+            "price": 62000.0
+          },
+          {
+            "name": "6002-Plastic Bag Medium",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 118000.0
+      }
+    },
+    {
+      "id": "025",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2767916999873705,
+        "total_s": 0.2802279000170529
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TWIST STRAWBERRY DONUT",
+            "quantity": 1.0,
+            "price": 10000.0
+          },
+          {
+            "name": "TLJ CROQUETTE",
+            "quantity": 1.0,
+            "price": 17000.0
+          },
+          {
+            "name": "POTATO PEPPER BAGEL",
+            "quantity": 1.0,
+            "price": 16000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 43000.0
+      }
+    },
+    {
+      "id": "026",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.19180760002927855,
+        "total_s": 0.19297209999058396
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Nasi Cap Cay Porsi B esar",
+            "quantity": 1.0,
+            "price": 65000.0
+          },
+          {
+            "name": "Teh Tawar",
+            "quantity": 2.0,
+            "price": null
+          },
+          {
+            "name": "Fu Yung Hai",
+            "quantity": 1.0,
+            "price": 65000.0
+          }
+        ],
+        "subtotal": 138000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 138000.0
+      }
+    },
+    {
+      "id": "027",
+      "error": null,
+      "field_f1": 0.3333333333333333,
+      "total_ok": false,
+      "flagged": false,
+      "repaired": false,
+      "real_error": true,
+      "problems": [],
+      "timings": {
+        "ocr_s": 0.28251649998128414,
+        "total_s": 0.2850606000283733
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "AYAM",
+            "quantity": null,
+            "price": 33000.0
+          },
+          {
+            "name": "OTAK",
+            "quantity": null,
+            "price": 23000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 56000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PKT AYAM",
+            "quantity": null,
+            "price": 33000.0
+          },
+          {
+            "name": "GULAI OTAK",
+            "quantity": null,
+            "price": 23000.0
+          }
+        ],
+        "subtotal": 56000.0,
+        "tax": 5600.0,
+        "service": null,
+        "discount": null,
+        "total": 61600.0
+      }
+    },
+    {
+      "id": "028",
+      "error": null,
+      "field_f1": 0.43478260869565216,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.4564881999976933,
+        "total_s": 0.4604944000020623
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "SAMGYOPSAL 2",
+            "quantity": null,
+            "price": 194000.0
+          },
+          {
+            "name": "SUL LUNG TANG 1",
+            "quantity": null,
+            "price": 75000.0
+          },
+          {
+            "name": "MAKOLI 1",
+            "quantity": null,
+            "price": 400000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": 38745.0,
+        "service": 18450.0,
+        "discount": 0.0,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "SAMGYOPSAL",
+            "quantity": 2.0,
+            "price": 194000.0
+          },
+          {
+            "name": "SUL LUNG TANG",
+            "quantity": 1.0,
+            "price": 75000.0
+          },
+          {
+            "name": "MAKOLI",
+            "quantity": 1.0,
+            "price": 100000.0
+          }
+        ],
+        "subtotal": 369000.0,
+        "tax": 38745.0,
+        "service": 18450.0,
+        "discount": 0.0,
+        "total": 426195.0
+      }
+    },
+    {
+      "id": "029",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3269124999642372,
+        "total_s": 0.32955259998561814
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "COLD OCHA",
+            "quantity": 1.0,
+            "price": 10909.0
+          },
+          {
+            "name": "BCA PROMO",
+            "quantity": 1.0,
+            "price": 54455.0
+          },
+          {
+            "name": "SKEWERED SHUMAI",
+            "quantity": 1.0,
+            "price": 12727.0
+          },
+          {
+            "name": "SKEWERED TOFU ROLL",
+            "quantity": 1.0,
+            "price": 12727.0
+          },
+          {
+            "name": "EBI TEMPURA",
+            "quantity": 1.0,
+            "price": 13636.0
+          },
+          {
+            "name": "KITSUNE UDON (KIDS)",
+            "quantity": 1.0,
+            "price": 28182.0
+          }
+        ],
+        "subtotal": 132636.0,
+        "tax": 13264.0,
+        "service": null,
+        "discount": null,
+        "total": 145900.0
+      }
+    },
+    {
+      "id": "030",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.25408829998923466,
+        "total_s": 0.257107800047379
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kupon 3",
+            "quantity": null,
+            "price": 28636.0
+          }
+        ],
+        "subtotal": 28636.0,
+        "tax": 2864.0,
+        "service": null,
+        "discount": null,
+        "total": 31500.0
+      }
+    },
+    {
+      "id": "031",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 1.2133846000069752,
+        "total_s": 1.2221705000265501
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "SALMON PESTO",
+            "quantity": 1.0,
+            "price": 85500.0
+          },
+          {
+            "name": "SALMON PESTO",
+            "quantity": 1.0,
+            "price": 85500.0
+          }
+        ],
+        "subtotal": 85500.0,
+        "tax": 18126.0,
+        "service": 10260.0,
+        "discount": null,
+        "total": 113886.0
+      }
+    },
+    {
+      "id": "032",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.7302398000028916,
+        "total_s": 0.7365280000376515
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "THAI ICED GREEN TEA",
+            "quantity": 1.0,
+            "price": 24000.0
+          }
+        ],
+        "subtotal": 24000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 24000.0
+      }
+    },
+    {
+      "id": "033",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.19453190005151555,
+        "total_s": 0.19704780000029132
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "GRILLED BABY POTATO (R",
+            "quantity": 1.0,
+            "price": 50500.0
+          },
+          {
+            "name": "HOT TUNA",
+            "quantity": 1.0,
+            "price": 67000.0
+          },
+          {
+            "name": "HOT TUNA",
+            "quantity": 1.0,
+            "price": 67000.0
+          }
+        ],
+        "subtotal": 117500.0,
+        "tax": 19557.0,
+        "service": 11070.0,
+        "discount": null,
+        "total": 148127.0
+      }
+    },
+    {
+      "id": "034",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.11261150002246723
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Ash Chick Sambal Matah",
+            "quantity": 5.0,
+            "price": 75000.0
+          },
+          {
+            "name": "Jamur Goreng",
+            "quantity": 2.0,
+            "price": 10000.0
+          }
+        ],
+        "subtotal": 85000.0,
+        "tax": 8500.0,
+        "service": null,
+        "discount": null,
+        "total": 93500.0
+      }
+    },
+    {
+      "id": "035",
+      "error": null,
+      "field_f1": 0.6666666666666666,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 44,004.00, but the total is 0.00."
+      ],
+      "timings": {
+        "ocr_s": 0.38595509994775057,
+        "total_s": 0.38822339999023825
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "id tee dtere",
+            "quantity": null,
+            "price": 4.0
+          },
+          {
+            "name": "“2IWIST OMT =————S~=«*M",
+            "quantity": null,
+            "price": 8000.0
+          },
+          {
+            "name": "BANANA DONUT",
+            "quantity": 1.0,
+            "price": 11000.0
+          },
+          {
+            "name": "CREAMCHEESE BREAD",
+            "quantity": 1.0,
+            "price": 13000.0
+          },
+          {
+            "name": "FRANKFRUT SAUSAGE ROLL",
+            "quantity": 1.0,
+            "price": 12000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 0.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TWIST DONUT",
+            "quantity": 2.0,
+            "price": 18000.0
+          },
+          {
+            "name": "BANANA DONUT",
+            "quantity": 1.0,
+            "price": 11000.0
+          },
+          {
+            "name": "CREAMCHEESE BREAD",
+            "quantity": 1.0,
+            "price": 13000.0
+          },
+          {
+            "name": "FRANKFRUT SAUSAGE ROLL",
+            "quantity": 1.0,
+            "price": 12000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 54000.0
+      }
+    },
+    {
+      "id": "036",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 1.4910734000150114,
+        "total_s": 1.4996872000047006
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "sespeenn sono mse ot 20 0 St 008",
+            "quantity": null,
+            "price": 2.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XXL Crispy Chicken",
+            "quantity": 1.0,
+            "price": 40000.0
+          }
+        ],
+        "subtotal": 40000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "037",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.16124109999509528,
+        "total_s": 0.16304750001290813
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Popcorn Salt (S)",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "038",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 1.2638480000314303
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XLB Org Pork 10x",
+            "quantity": 1.0,
+            "price": 78000.0
+          },
+          {
+            "name": "Sicito Babi",
+            "quantity": 1.0,
+            "price": 65000.0
+          },
+          {
+            "name": "Hotplate Tahu",
+            "quantity": 1.0,
+            "price": 58000.0
+          },
+          {
+            "name": "DF Fish Fillet Garlc",
+            "quantity": 1.0,
+            "price": 108000.0
+          },
+          {
+            "name": "LM Pork Belly",
+            "quantity": 1.0,
+            "price": 88000.0
+          },
+          {
+            "name": "Siew Mai",
+            "quantity": 1.0,
+            "price": 38800.0
+          },
+          {
+            "name": "Kwan Yin Cup",
+            "quantity": 5.0,
+            "price": 50000.0
+          },
+          {
+            "name": "Herbal Jelly",
+            "quantity": 1.0,
+            "price": 38000.0
+          },
+          {
+            "name": "Onde-Onde",
+            "quantity": 1.0,
+            "price": 38000.0
+          }
+        ],
+        "subtotal": 561800.0,
+        "tax": 60394.0,
+        "service": 42135.0,
+        "discount": null,
+        "total": 664329.0
+      }
+    },
+    {
+      "id": "039",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2378951000282541
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "LUNCH BOX 3P SET W/RED BAG & SP00 N.",
+            "quantity": 8.0,
+            "price": 1944000.0
+          },
+          {
+            "name": "RICE CASE 7L W/CUP",
+            "quantity": 5.0,
+            "price": 975000.0
+          },
+          {
+            "name": "LUNCH BOX 3P SET W/BLACK BAG & SP OON",
+            "quantity": 4.0,
+            "price": 972000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "040",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.12589919997844845
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Snack Lestari All",
+            "quantity": 2.0,
+            "price": 54000.0
+          },
+          {
+            "name": "Bakery Aneka Sisir Banana,Pizza,yoko,Mar mer,Daging,abon,keju,cokelat,dll",
+            "quantity": 2.0,
+            "price": 14000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 68000.0
+      }
+    },
+    {
+      "id": "041",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.24532379995798692,
+        "total_s": 0.2468461999669671
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Chicken Maryland",
+            "quantity": null,
+            "price": 47619.0
+          },
+          {
+            "name": "Cappucino (Hot/Iced)",
+            "quantity": null,
+            "price": 30303.0
+          },
+          {
+            "name": "Naga Lychee Juice",
+            "quantity": null,
+            "price": 34632.0
+          },
+          {
+            "name": "Cafe Latte",
+            "quantity": null,
+            "price": 30303.0
+          },
+          {
+            "name": "Hot Chocolate Marshmallo",
+            "quantity": null,
+            "price": 30303.0
+          },
+          {
+            "name": "Chicken Cesar Salad",
+            "quantity": null,
+            "price": 43290.0
+          },
+          {
+            "name": "Mineral Water",
+            "quantity": null,
+            "price": 12987.0
+          },
+          {
+            "name": "Mineral Water",
+            "quantity": null,
+            "price": 12987.0
+          },
+          {
+            "name": "Lychee/Peach/Lemon/Mango",
+            "quantity": null,
+            "price": 25974.0
+          },
+          {
+            "name": "Chicken Maryland",
+            "quantity": null,
+            "price": 47619.0
+          }
+        ],
+        "subtotal": 316017.0,
+        "tax": null,
+        "service": 48982.68,
+        "discount": null,
+        "total": 365000.0
+      }
+    },
+    {
+      "id": "042",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.7358660000027157
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Chicken HCC. 1Pcs",
+            "quantity": 1.0,
+            "price": 15000.0
+          }
+        ],
+        "subtotal": 15000.0,
+        "tax": 1500.0,
+        "service": null,
+        "discount": null,
+        "total": 16500.0
+      }
+    },
+    {
+      "id": "043",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 1.6502837999723852
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Cheese Tart",
+            "quantity": 6.0,
+            "price": 165000.0
+          }
+        ],
+        "subtotal": 165000.0,
+        "tax": 15000.0,
+        "service": null,
+        "discount": null,
+        "total": 165000.0
+      }
+    },
+    {
+      "id": "044",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2522158999927342
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Combo 1",
+            "quantity": 1.0,
+            "price": 30000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 30000.0
+      }
+    },
+    {
+      "id": "045",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2801776999840513,
+        "total_s": 0.28336529998341575
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Lemon Tea (L).",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Mike & Ike Original",
+            "quantity": 1.0,
+            "price": 28000.0
+          },
+          {
+            "name": "Mike & Berry",
+            "quantity": 1.0,
+            "price": 28000.0
+          },
+          {
+            "name": "Roti Keju Manis.",
+            "quantity": 1.0,
+            "price": 7000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 88000.0
+      }
+    },
+    {
+      "id": "046",
+      "error": null,
+      "field_f1": 0.5,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2876302000368014,
+        "total_s": 0.2911180999944918
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "/ 1X S-Bubble Wilk Tea 620,000",
+            "quantity": null,
+            "price": 20000.0
+          },
+          {
+            "name": "$-Caramel Hilk Tea €20,000",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "S-Bubble Milk Tea",
+            "quantity": 1.0,
+            "price": 20000.0
+          },
+          {
+            "name": "S-Caramel Milk Tea",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "047",
+      "error": null,
+      "field_f1": 0.4444444444444444,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "ocr_s": 0.3887273000436835,
+        "total_s": 0.39200629998231307
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "COPIA 1 /GB 1",
+            "quantity": null,
+            "price": 45000.0
+          },
+          {
+            "name": "PLASTIC BAG RED CENTRAL SI 1",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "COPIA 1 /GB 1",
+            "quantity": null,
+            "price": 18000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 63000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "COPIA 1 /GB",
+            "quantity": 1.0,
+            "price": 45000.0
+          },
+          {
+            "name": "PLASTIC BAG RED CENTRAL SI",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "COPIA 1 /GB",
+            "quantity": 1.0,
+            "price": 18000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": 0.0,
+        "total": 63000.0
+      }
+    },
+    {
+      "id": "048",
+      "error": null,
+      "field_f1": 0.7272727272727272,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": false,
+      "problems": [
+        "Items add up to 25,000.00, but the subtotal is 22,728.00.",
+        "Subtotal + tax + service - discount = 22,728.00, but the total is 25,000.00."
+      ],
+      "timings": {
+        "ocr_s": 0.30510930001037195,
+        "total_s": 0.30819619999965653
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "S-Hazelnut KOI Cafe @25,000",
+            "quantity": 1.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": 22728.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 25000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "S-Hazelnut KOI Cafe",
+            "quantity": 1.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": 22728.0,
+        "tax": 2272.0,
+        "service": null,
+        "discount": null,
+        "total": 25000.0
+      }
+    },
+    {
+      "id": "049",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.1635620000306517,
+        "total_s": 0.16588820004835725
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Ptgs Eggtart",
+            "quantity": 1.0,
+            "price": 12000.0
+          },
+          {
+            "name": "Choco Melt",
+            "quantity": 1.0,
+            "price": 11000.0
+          }
+        ],
+        "subtotal": 23000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 23000.0
+      }
+    },
+    {
+      "id": "050",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3341607000329532,
+        "total_s": 0.3367464999901131
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Superice Cauburry",
+            "quantity": 1.0,
+            "price": 17727.0
+          }
+        ],
+        "subtotal": 17727.0,
+        "tax": 1773.0,
+        "service": null,
+        "discount": null,
+        "total": 19500.0
+      }
+    },
+    {
+      "id": "051",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2775388999725692,
+        "total_s": 0.28026329999556765
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "(TA) NASI GRG TERI MEDAN",
+            "quantity": 4.0,
+            "price": 165460.0
+          },
+          {
+            "name": "(TA) BIHUN GORENG SEAFOOD",
+            "quantity": 1.0,
+            "price": 40456.0
+          },
+          {
+            "name": "(TA) KWETIAW SEAFOOD SIRAM",
+            "quantity": 1.0,
+            "price": 42274.0
+          },
+          {
+            "name": "(TA) NASI GORENG",
+            "quantity": 2.0,
+            "price": 55456.0
+          }
+        ],
+        "subtotal": 303646.0,
+        "tax": 30365.0,
+        "service": null,
+        "discount": null,
+        "total": 334000.0
+      }
+    },
+    {
+      "id": "052",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3469277999829501,
+        "total_s": 0.35037999995984137
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "THAI ICED TEA",
+            "quantity": 1.0,
+            "price": 20000.0
+          },
+          {
+            "name": "THAI ICED TEA",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": 40000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "053",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3834676999831572,
+        "total_s": 0.38658490002853796
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Pecel Komplit + Nasi",
+            "quantity": 1.0,
+            "price": 42000.0
+          },
+          {
+            "name": "SOTO KUDUS",
+            "quantity": 1.0,
+            "price": 47000.0
+          },
+          {
+            "name": "Mineral Water",
+            "quantity": 2.0,
+            "price": 18000.0
+          }
+        ],
+        "subtotal": 107000.0,
+        "tax": 11235.0,
+        "service": 5350.0,
+        "discount": null,
+        "total": 123585.0
+      }
+    },
+    {
+      "id": "054",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.336190500005614,
+        "total_s": 0.339348700013943
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "KACANG MERAH",
+            "quantity": null,
+            "price": 10000.0
+          }
+        ],
+        "subtotal": 10000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 10000.0
+      }
+    },
+    {
+      "id": "055",
+      "error": null,
+      "field_f1": 0.8571428571428571,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 54,000.00, but the total is 0.00."
+      ],
+      "timings": {
+        "ocr_s": 0.3466816999716684,
+        "total_s": 0.34899699996458367
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "APPLE CINNAMON PASTRY",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "ROYAL CHEESE TART",
+            "quantity": 2.0,
+            "price": 32000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 0.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "APPLE CINNAMON PASTRY",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "ROYAL CHEESE TART",
+            "quantity": 2.0,
+            "price": 32000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 54000.0
+      }
+    },
+    {
+      "id": "056",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.43560360005358234,
+        "total_s": 0.44009420002112165
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "AIR MINERAL. : =o.",
+            "quantity": null,
+            "price": 181.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "AIR MINERAL",
+            "quantity": null,
+            "price": 8181.0
+          }
+        ],
+        "subtotal": 8181.0,
+        "tax": 818.0,
+        "service": null,
+        "discount": null,
+        "total": 8999.0
+      }
+    },
+    {
+      "id": "057",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.20344299997668713,
+        "total_s": 0.2054070999729447
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "LOE Du. 7",
+            "quantity": null,
+            "price": 7.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "ICED TT",
+            "quantity": null,
+            "price": 20000.0
+          },
+          {
+            "name": "ICED GT",
+            "quantity": null,
+            "price": 22000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "058",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.7233218000037596,
+        "total_s": 0.7274299000273459
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PHO BO TAI",
+            "quantity": 1.0,
+            "price": 55000.0
+          }
+        ],
+        "subtotal": 55000.0,
+        "tax": 5500.0,
+        "service": null,
+        "discount": null,
+        "total": 60500.0
+      }
+    },
+    {
+      "id": "059",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 3.8894885000190698,
+        "total_s": 3.9014928999822587
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "ots 7 RS",
+            "quantity": null,
+            "price": 33.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Tahu Isi",
+            "quantity": 2.0,
+            "price": 78000.0
+          },
+          {
+            "name": "Tea",
+            "quantity": 5.0,
+            "price": 30000.0
+          },
+          {
+            "name": "Kepiting 7-8.4ons - Chilly 0.7 1",
+            "quantity": 1.0,
+            "price": 297490.0
+          },
+          {
+            "name": "Udang Telur Asin - Regular",
+            "quantity": 1.0,
+            "price": 47500.0
+          },
+          {
+            "name": "Kailan 2 Rasa",
+            "quantity": 1.0,
+            "price": 45000.0
+          },
+          {
+            "name": "Mantau - 2 pcs",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Sweet Tea",
+            "quantity": 2.0,
+            "price": 16000.0
+          },
+          {
+            "name": "Nasi Putih",
+            "quantity": 7.0,
+            "price": 42000.0
+          },
+          {
+            "name": "Mantau - 3 pcs",
+            "quantity": 1.0,
+            "price": 37500.0
+          }
+        ],
+        "subtotal": 618490.0,
+        "tax": 61849.0,
+        "service": null,
+        "discount": null,
+        "total": 680500.0
+      }
+    },
+    {
+      "id": "060",
+      "error": null,
+      "field_f1": 0.3076923076923077,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 51,250.00, but the total is 26,250.00."
+      ],
+      "timings": {
+        "ocr_s": 0.3181883000070229,
+        "total_s": 0.32113709999248385
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Ds 12.500",
+            "quantity": null,
+            "price": 25000.0
+          },
+          {
+            "name": "Subtota]",
+            "quantity": null,
+            "price": 26250.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 26250.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Topping Milo Sparkle (untuk 1 Po rsi)",
+            "quantity": 1.0,
+            "price": 1250.0
+          },
+          {
+            "name": "Bola Ubi Mini Original (14 Pcs )",
+            "quantity": 2.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": 26250.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 26250.0
+      }
+    },
+    {
+      "id": "061",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.21562770003220066,
+        "total_s": 0.218389899993781
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TALAM UNGU",
+            "quantity": 1.0,
+            "price": 6500.0
+          },
+          {
+            "name": "AREM - AREM",
+            "quantity": 1.0,
+            "price": 8000.0
+          },
+          {
+            "name": "LEMPER",
+            "quantity": 2.0,
+            "price": 18000.0
+          },
+          {
+            "name": "MIKA SEDANG",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "PLASTIK KECIL",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "TEH KOTAK",
+            "quantity": 1.0,
+            "price": 5000.0
+          }
+        ],
+        "subtotal": 24500.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 24500.0
+      }
+    },
+    {
+      "id": "062",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2975043000187725,
+        "total_s": 0.3005432999925688
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XXI Java Tea (M)",
+            "quantity": 1.0,
+            "price": 18000.0
+          },
+          {
+            "name": "Combo 2",
+            "quantity": 1.0,
+            "price": 30000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 48000.0
+      }
+    },
+    {
+      "id": "063",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.19927280000410974,
+        "total_s": 0.20061649999115616
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "sueut!",
+            "quantity": null,
+            "price": 4.0
+          },
+          {
+            "name": "Less Ice",
+            "quantity": null,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kopi Susu Kampung.",
+            "quantity": 1.0,
+            "price": 19000.0
+          },
+          {
+            "name": "Kopi Susu Kampung.",
+            "quantity": 2.0,
+            "price": 38000.0
+          }
+        ],
+        "subtotal": 57000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 57000.0
+      }
+    },
+    {
+      "id": "064",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.38505420001456514
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "SINGLE SCOOP",
+            "quantity": null,
+            "price": 16000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 16000.0
+      }
+    },
+    {
+      "id": "065",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3650381999905221,
+        "total_s": 0.3680708999745548
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Bubur Polos + Telur",
+            "quantity": 1.0,
+            "price": 13000.0
+          }
+        ],
+        "subtotal": 13000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 13000.0
+      }
+    },
+    {
+      "id": "066",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2568236000370234
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PILLOW DURIA",
+            "quantity": null,
+            "price": 36364.0
+          },
+          {
+            "name": "PLASTIK 25",
+            "quantity": null,
+            "price": 0.0
+          }
+        ],
+        "subtotal": 36364.0,
+        "tax": 3636.0,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "067",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.13233709998894483
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CHEESE JOHN",
+            "quantity": 1.0,
+            "price": 9500.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 9500.0
+      }
+    },
+    {
+      "id": "068",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2000347999855876,
+        "total_s": 0.20194199995603412
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "ICED TT",
+            "quantity": null,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 20000.0
+      }
+    },
+    {
+      "id": "069",
+      "error": null,
+      "field_f1": 0.631578947368421,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 64,000.00, but the total is 74,000.00."
+      ],
+      "timings": {
+        "ocr_s": 1.1699851000448689,
+        "total_s": 1.176233299949672
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "[MD] SOFT MORNING ROLL",
+            "quantity": 1.0,
+            "price": 18000.0
+          },
+          {
+            "name": "EAL HONEY PANCAKE BREAD",
+            "quantity": 2.0,
+            "price": 20000.0
+          },
+          {
+            "name": "MANGE",
+            "quantity": null,
+            "price": 26000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 74000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[MD] SOFT MORNING ROLL",
+            "quantity": 1.0,
+            "price": 18000.0
+          },
+          {
+            "name": "REAL HONEY PANCAKE BREAD",
+            "quantity": 2.0,
+            "price": 20000.0
+          },
+          {
+            "name": "CUSTARD BRIOCHE",
+            "quantity": 4.0,
+            "price": 36000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 74000.0
+      }
+    },
+    {
+      "id": "070",
+      "error": null,
+      "field_f1": 0.47457627118644063,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found.",
+        "Items add up to 3,820,370.00, but the subtotal is 1,343,000.00."
+      ],
+      "timings": {
+        "ocr_s": 0.5115680000162683,
+        "total_s": 0.5149916000082158
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "UDANG RE 214,000",
+            "quantity": null,
+            "price": 432.0
+          },
+          {
+            "name": "AYM GR JUN NJAN",
+            "quantity": null,
+            "price": 108000.0
+          },
+          {
+            "name": "SAPO TH SEAFOOD",
+            "quantity": null,
+            "price": 172000.0
+          },
+          {
+            "name": "POCAI 3 111,000",
+            "quantity": null,
+            "price": 222000.0
+          },
+          {
+            "name": "GURAME FILLET M",
+            "quantity": null,
+            "price": 163000.0
+          },
+          {
+            "name": "BIHUN GORENG JJ",
+            "quantity": null,
+            "price": 116000.0
+          },
+          {
+            "name": "ICED TEA 12,000",
+            "quantity": null,
+            "price": 60000.0
+          },
+          {
+            "name": "NASI PUTIH 16,000",
+            "quantity": null,
+            "price": 70000.0
+          },
+          {
+            "name": "FOOD",
+            "quantity": null,
+            "price": 1213000.0
+          },
+          {
+            "name": "BEVERAGES ~ \"",
+            "quantity": null,
+            "price": 60000.0
+          },
+          {
+            "name": "OTHERS",
+            "quantity": null,
+            "price": 70000.0
+          },
+          {
+            "name": "DU",
+            "quantity": null,
+            "price": 1565938.0
+          }
+        ],
+        "subtotal": 1343000.0,
+        "tax": 142358.0,
+        "service": 80580.0,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "UDANG RE",
+            "quantity": 2.0,
+            "price": 432000.0
+          },
+          {
+            "name": "=*LARGE*==",
+            "quantity": 2.0,
+            "price": null
+          },
+          {
+            "name": "AYM GR JUN NJAN",
+            "quantity": 1.0,
+            "price": 108000.0
+          },
+          {
+            "name": "SAPO TH SEAFOOD",
+            "quantity": 1.0,
+            "price": 172000.0
+          },
+          {
+            "name": "POCAI 3",
+            "quantity": 2.0,
+            "price": 222000.0
+          },
+          {
+            "name": "=*MEDIUM*=",
+            "quantity": 2.0,
+            "price": null
+          },
+          {
+            "name": "GURAME FILLET M",
+            "quantity": 1.0,
+            "price": 163000.0
+          },
+          {
+            "name": "BIHUN GORENG JJ",
+            "quantity": 1.0,
+            "price": 116000.0
+          },
+          {
+            "name": "ICED TEA",
+            "quantity": 5.0,
+            "price": 60000.0
+          },
+          {
+            "name": "NASI PUTIH",
+            "quantity": 7.0,
+            "price": 70000.0
+          }
+        ],
+        "subtotal": 1343000.0,
+        "tax": 142358.0,
+        "service": 80580.0,
+        "discount": null,
+        "total": 1565938.0
+      }
+    },
+    {
+      "id": "071",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.185043899982702,
+        "total_s": 0.186929399962537
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "fg#",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "er",
+            "quantity": null,
+            "price": 200200.0
+          },
+          {
+            "name": "Kermbalian",
+            "quantity": null,
+            "price": 22000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Cuka Apel Tetes",
+            "quantity": 1.0,
+            "price": 198000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 198000.0
+      }
+    },
+    {
+      "id": "072",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3416105000069365,
+        "total_s": 0.3451721000019461
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Ghoco Devil",
+            "quantity": 4.0,
+            "price": 15.9
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Choco Devil",
+            "quantity": 1.0,
+            "price": 15909.0
+          }
+        ],
+        "subtotal": 15909.0,
+        "tax": 1591.0,
+        "service": null,
+        "discount": null,
+        "total": 17500.0
+      }
+    },
+    {
+      "id": "073",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.3233419000171125,
+        "total_s": 0.32636639999691397
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Tendered:",
+            "quantity": null,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "1001-Choco Bun",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "6001-Plastic Bag Small",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 22000.0
+      }
+    },
+    {
+      "id": "074",
+      "error": null,
+      "field_f1": 0.23529411764705882,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 1.4379701999714598,
+        "total_s": 1.4465274999965914
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "BLACKCURRANT 32 ,",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "SPRITE 32 ,",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "BEVERAGE »",
+            "quantity": null,
+            "price": 64000.0
+          },
+          {
+            "name": "] GRILLED CALAMARI 85 ,",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "DINE FOR 2",
+            "quantity": 1.0,
+            "price": 129000.0
+          },
+          {
+            "name": "et FOOD",
+            "quantity": null,
+            "price": 214000.0
+          },
+          {
+            "name": "SUBTTL",
+            "quantity": null,
+            "price": 278000.0
+          },
+          {
+            "name": "senmiCewGharge",
+            "quantity": null,
+            "price": 22240.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BLACKCURRANT",
+            "quantity": 1.0,
+            "price": 32000.0
+          },
+          {
+            "name": "SPRITE",
+            "quantity": 1.0,
+            "price": 32000.0
+          },
+          {
+            "name": "GRILLED CALAMARI",
+            "quantity": 1.0,
+            "price": 85000.0
+          },
+          {
+            "name": "DINE FOR 2",
+            "quantity": 1.0,
+            "price": 129000.0
+          }
+        ],
+        "subtotal": 278000.0,
+        "tax": 30024.0,
+        "service": 22240.0,
+        "discount": null,
+        "total": 330264.0
+      }
+    },
+    {
+      "id": "075",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.14342320000287145
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CHOCO PUFF",
+            "quantity": 1.0,
+            "price": 29091.0
+          },
+          {
+            "name": "CREAMY BEEF CLS FTC",
+            "quantity": 1.0,
+            "price": 42727.0
+          },
+          {
+            "name": "NEW ORIENTAL CHK RICE",
+            "quantity": 1.0,
+            "price": 34545.0
+          },
+          {
+            "name": "LIPTON PITCHER",
+            "quantity": 1.0,
+            "price": 54545.0
+          },
+          {
+            "name": "SC/P SUPER SUPREME",
+            "quantity": 1.0,
+            "price": 47273.0
+          },
+          {
+            "name": "CB/P BLACK PEPP BEEF",
+            "quantity": 1.0,
+            "price": 48182.0
+          }
+        ],
+        "subtotal": 256363.0,
+        "tax": 25637.0,
+        "service": null,
+        "discount": null,
+        "total": 282000.0
+      }
+    },
+    {
+      "id": "076",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2779651000164449
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BASO TAHU",
+            "quantity": null,
+            "price": 46000.0
+          },
+          {
+            "name": "NASI PUTIH",
+            "quantity": null,
+            "price": 6000.0
+          },
+          {
+            "name": "BASO TAHU",
+            "quantity": null,
+            "price": 46000.0
+          },
+          {
+            "name": "NASI PUTIH",
+            "quantity": 2.0,
+            "price": 12000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "077",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 1.023645100009162,
+        "total_s": 1.0294427000335418
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TRIPPLE CHEESE",
+            "quantity": 1.0,
+            "price": 17000.0
+          }
+        ],
+        "subtotal": 17000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 17000.0
+      }
+    },
+    {
+      "id": "078",
+      "error": null,
+      "field_f1": 0.6,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 1.3254824000177905,
+        "total_s": 1.3320322000072338
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Lemon Tea (L)",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Extra Jelly Lychee",
+            "quantity": 1.0,
+            "price": 5000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Lemon Tea (L)",
+            "quantity": 1.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 30000.0
+      }
+    },
+    {
+      "id": "079",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.1914462000131607,
+        "total_s": 0.1934272000216879
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "yO x",
+            "quantity": null,
+            "price": 1.0
+          },
+          {
+            "name": "fotal Item:",
+            "quantity": null,
+            "price": 2.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "1001-Choco Bun",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "6001-Plastic Bag Small",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 22000.0
+      }
+    },
+    {
+      "id": "080",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.14103200001409277,
+        "total_s": 0.14322749996790662
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Viet Milk Coffee",
+            "quantity": 1.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": 25000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 25000.0
+      }
+    },
+    {
+      "id": "081",
+      "error": null,
+      "field_f1": 0.16666666666666669,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 1.0186732000438496,
+        "total_s": 1.024777400016319
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "re ue",
+            "quantity": null,
+            "price": 28000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "3002-Kyoto Choco Mochi",
+            "quantity": 2.0,
+            "price": 28000.0
+          },
+          {
+            "name": "1001-Choco Bun",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "6001-Plastic Bag Small",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 50000.0
+      }
+    },
+    {
+      "id": "082",
+      "error": null,
+      "field_f1": 0.3529411764705882,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.31916940002702177,
+        "total_s": 0.3228067000163719
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Chocolate Log Cake",
+            "quantity": null,
+            "price": 115000.0
+          },
+          {
+            "name": "Snowman Cake Chocolate 1x",
+            "quantity": null,
+            "price": 60000.0
+          },
+          {
+            "name": "Strawberry Log Cake 2x",
+            "quantity": null,
+            "price": 105000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Chocolate Log Cake",
+            "quantity": 1.0,
+            "price": 115000.0
+          },
+          {
+            "name": "Snowman Cake Chocolate",
+            "quantity": 1.0,
+            "price": 60000.0
+          },
+          {
+            "name": "Strawberry Log Cake",
+            "quantity": 2.0,
+            "price": 210000.0
+          }
+        ],
+        "subtotal": 385000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 385000.0
+      }
+    },
+    {
+      "id": "083",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2417208999977447
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "COOKIES AND CREAM",
+            "quantity": 1.0,
+            "price": 20909.0
+          }
+        ],
+        "subtotal": 20909.0,
+        "tax": 2091.0,
+        "service": null,
+        "discount": null,
+        "total": 23000.0
+      }
+    },
+    {
+      "id": "084",
+      "error": null,
+      "field_f1": 0.35294117647058826,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found.",
+        "Items add up to 91,200.00, but the subtotal is 36,000.00."
+      ],
+      "timings": {
+        "ocr_s": 0.23021090001566336,
+        "total_s": 0.23188380000647157
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Ix",
+            "quantity": null,
+            "price": 12000.0
+          },
+          {
+            "name": "Rp",
+            "quantity": null,
+            "price": 39600.0
+          },
+          {
+            "name": "Rp",
+            "quantity": null,
+            "price": 39600.0
+          }
+        ],
+        "subtotal": 36000.0,
+        "tax": 3600.0,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kroket",
+            "quantity": 1.0,
+            "price": 12000.0
+          },
+          {
+            "name": "Arem Arem",
+            "quantity": 2.0,
+            "price": 24000.0
+          }
+        ],
+        "subtotal": 36000.0,
+        "tax": 3600.0,
+        "service": null,
+        "discount": null,
+        "total": 39600.0
+      }
+    },
+    {
+      "id": "085",
+      "error": null,
+      "field_f1": 0.5142857142857143,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 250,665.00, but the total is 197,450.00."
+      ],
+      "timings": {
+        "ocr_s": 0.883798900002148,
+        "total_s": 0.8884651000262238
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "Nasi PUtih",
+            "quantity": 3.0,
+            "price": 30000.0
+          },
+          {
+            "name": "Nasi Tambah ?.",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "Ayam Pop",
+            "quantity": 2.0,
+            "price": 40000.0
+          },
+          {
+            "name": "Samabal sp",
+            "quantity": 1.0,
+            "price": 11000.0
+          },
+          {
+            "name": "Kerupuk KUah Se O",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "i lifer Rema Besa 28",
+            "quantity": null,
+            "price": 200.0
+          },
+          {
+            "name": "Telur Dadar",
+            "quantity": 1.0,
+            "price": 10000.0
+          },
+          {
+            "name": "Teh Manis",
+            "quantity": 1.0,
+            "price": 9000.0
+          },
+          {
+            "name": "1S Batu 4",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "in otal",
+            "quantity": null,
+            "price": 129500.0
+          },
+          {
+            "name": "Se Meest 1gy 1?",
+            "quantity": null,
+            "price": 956.0
+          },
+          {
+            "name": "TtlL Makanan 159. S",
+            "quantity": null,
+            "price": 9.0
+          },
+          {
+            "name": "TEL Minuman",
+            "quantity": null,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 197450.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Nasi Putih",
+            "quantity": 3.0,
+            "price": 30000.0
+          },
+          {
+            "name": "Nasi Tambah",
+            "quantity": 1.0,
+            "price": 7000.0
+          },
+          {
+            "name": "Ayam Pop",
+            "quantity": 2.0,
+            "price": 40000.0
+          },
+          {
+            "name": "Samabal SP",
+            "quantity": 1.0,
+            "price": 11000.0
+          },
+          {
+            "name": "Sambal Gabus Asin Cb",
+            "quantity": 1.0,
+            "price": 18000.0
+          },
+          {
+            "name": "Kerupuk Kuah",
+            "quantity": 1.0,
+            "price": 15000.0
+          },
+          {
+            "name": "Ikan Bawal Besa",
+            "quantity": 1.0,
+            "price": 28500.0
+          },
+          {
+            "name": "Telur Dadar",
+            "quantity": 1.0,
+            "price": 10000.0
+          },
+          {
+            "name": "Teh Es",
+            "quantity": 1.0,
+            "price": 7000.0
+          },
+          {
+            "name": "Teh Manis",
+            "quantity": 1.0,
+            "price": 9000.0
+          },
+          {
+            "name": "Es Batu",
+            "quantity": 1.0,
+            "price": 4000.0
+          }
+        ],
+        "subtotal": 179500.0,
+        "tax": 17950.0,
+        "service": null,
+        "discount": null,
+        "total": 197450.0
+      }
+    },
+    {
+      "id": "086",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.1719242000253871,
+        "total_s": 0.17385790002299473
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Cheezemania",
+            "quantity": 1.0,
+            "price": 9500.0
+          },
+          {
+            "name": "Mamamia",
+            "quantity": 1.0,
+            "price": 12500.0
+          }
+        ],
+        "subtotal": 22000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 22000.0
+      }
+    },
+    {
+      "id": "087",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2676227000192739
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PHOTAI CHIN",
+            "quantity": 1.0,
+            "price": 36500.0
+          }
+        ],
+        "subtotal": 36500.0,
+        "tax": 3650.0,
+        "service": null,
+        "discount": null,
+        "total": 40150.0
+      }
+    },
+    {
+      "id": "088",
+      "error": null,
+      "field_f1": 0.2222222222222222,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found."
+      ],
+      "timings": {
+        "ocr_s": 0.37188039999455214,
+        "total_s": 0.3753120999899693
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 47000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "STIX ECLAIRS",
+            "quantity": 1.0,
+            "price": 19000.0
+          },
+          {
+            "name": "ALMOND CREAM CHEESE",
+            "quantity": 1.0,
+            "price": 28000.0
+          }
+        ],
+        "subtotal": 47000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 47000.0
+      }
+    },
+    {
+      "id": "089",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.2613662999938242
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XXL Crispy Chicken",
+            "quantity": 1.0,
+            "price": 40000.0
+          }
+        ],
+        "subtotal": 40000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "090",
+      "error": null,
+      "field_f1": 1.0,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "ocr_s": 0.35006630001589656,
+        "total_s": 0.35258479998447
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "CIRENG PANDAWA",
+            "quantity": 1.0,
+            "price": 26818.0
+          }
+        ],
+        "subtotal": 26818.0,
+        "tax": 2681.0,
+        "service": null,
+        "discount": null,
+        "total": 29500.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CIRENG PANDAWA",
+            "quantity": 1.0,
+            "price": 26818.0
+          }
+        ],
+        "subtotal": 26818.0,
+        "tax": 2681.0,
+        "service": null,
+        "discount": null,
+        "total": 29500.0
+      }
+    },
+    {
+      "id": "091",
+      "error": null,
+      "field_f1": 0.4615384615384615,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.11474140000063926,
+        "total_s": 0.11550449999049306
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "BAKSO BNGKS -",
+            "quantity": 1.0,
+            "price": 15000.0
+          },
+          {
+            "name": "GORENGAN +",
+            "quantity": 8.0,
+            "price": 6000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BAKSO BNGKS",
+            "quantity": 1.0,
+            "price": 15000.0
+          },
+          {
+            "name": "GORENGAN",
+            "quantity": 6.0,
+            "price": 6000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 21000.0
+      }
+    },
+    {
+      "id": "092",
+      "error": null,
+      "field_f1": 0.4,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found."
+      ],
+      "timings": {
+        "ocr_s": 0.19366140000056475,
+        "total_s": 0.19543580000754446
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 240000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "- TICKET CP",
+            "quantity": 4.0,
+            "price": 240000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 240000.0
+      }
+    },
+    {
+      "id": "093",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2884788999799639,
+        "total_s": 0.29156580002745613
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "THAI ICED TEA (L)",
+            "quantity": 1.0,
+            "price": 16363.0
+          }
+        ],
+        "subtotal": 16363.0,
+        "tax": 1636.0,
+        "service": null,
+        "discount": null,
+        "total": 17999.0
+      }
+    },
+    {
+      "id": "094",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.39332630002172664,
+        "total_s": 0.39653130003716797
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TAHU GORENG",
+            "quantity": 1.0,
+            "price": 28000.0
+          },
+          {
+            "name": "CAKWE",
+            "quantity": 1.0,
+            "price": 17000.0
+          },
+          {
+            "name": "PHO TAI CHIN(R)",
+            "quantity": 1.0,
+            "price": 63000.0
+          },
+          {
+            "name": "TEA",
+            "quantity": 1.0,
+            "price": 11000.0
+          }
+        ],
+        "subtotal": 119000.0,
+        "tax": 12733.0,
+        "service": 8330.0,
+        "discount": null,
+        "total": 140063.0
+      }
+    },
+    {
+      "id": "095",
+      "error": "InputError: No text was found in the image.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 0.24721990001853555
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BASO TAHU",
+            "quantity": 1.0,
+            "price": 43181.0
+          },
+          {
+            "name": "ES JERUK",
+            "quantity": 1.0,
+            "price": 13000.0
+          }
+        ],
+        "subtotal": 56181.0,
+        "tax": 5618.0,
+        "service": null,
+        "discount": null,
+        "total": 61799.0
+      }
+    },
+    {
+      "id": "096",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.2765143000287935,
+        "total_s": 0.280127200006973
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BBQ Chicken",
+            "quantity": 1.0,
+            "price": 41000.0
+          }
+        ],
+        "subtotal": 41000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 41000.0
+      }
+    },
+    {
+      "id": "097",
+      "error": null,
+      "field_f1": 0.75,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "ocr_s": 0.17267169995466247,
+        "total_s": 0.1738980999798514
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "BUBUR GO",
+            "quantity": null,
+            "price": 40000.0
+          },
+          {
+            "name": "PUYUH GO",
+            "quantity": null,
+            "price": 6000.0
+          },
+          {
+            "name": "SATECATIEGO",
+            "quantity": null,
+            "price": 9000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 55000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BUBUR GO",
+            "quantity": 2.0,
+            "price": 40000.0
+          },
+          {
+            "name": "PUYUH GO",
+            "quantity": null,
+            "price": 6000.0
+          },
+          {
+            "name": "SATE ATI GO",
+            "quantity": 3.0,
+            "price": 9000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 55000.0
+      }
+    },
+    {
+      "id": "098",
+      "error": null,
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "No items were found.",
+        "No total was found."
+      ],
+      "timings": {
+        "ocr_s": 0.7748829000047408,
+        "total_s": 0.7816035999567248
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BLACK PAPPER MEATBALL PAS",
+            "quantity": 1.0,
+            "price": 79000.0
+          },
+          {
+            "name": "TRUFFLE CREAM",
+            "quantity": 1.0,
+            "price": 77000.0
+          },
+          {
+            "name": "EARL GREY MILK TEA",
+            "quantity": 1.0,
+            "price": 59000.0
+          }
+        ],
+        "subtotal": 215000.0,
+        "tax": 22790.0,
+        "service": 12900.0,
+        "discount": null,
+        "total": 250690.0
+      }
+    },
+    {
+      "id": "099",
+      "error": null,
+      "field_f1": 0.34285714285714286,
+      "total_ok": true,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "Items add up to 143,182.00, but the subtotal is 68,180.00.",
+        "Subtotal + tax + service - discount = 68,180.00, but the total is 75,000.00."
+      ],
+      "timings": {
+        "ocr_s": 0.38038459996460006,
+        "total_s": 0.38155460002599284
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "FL-Xmas 30 Off",
+            "quantity": 1.0,
+            "price": 68180.0
+          },
+          {
+            "name": "/PAKET SLICES",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "1» FL Cake - French",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "PAKET SLICES",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "1» FL Cake -Green",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "PAKET SLICES",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "BIAYA TAMBAHAN",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "BIAYA CC",
+            "quantity": null,
+            "price": 0.0
+          },
+          {
+            "name": "PEMBULATAN",
+            "quantity": null,
+            "price": 2.0
+          },
+          {
+            "name": "NON TUNA!",
+            "quantity": null,
+            "price": 75000.0
+          }
+        ],
+        "subtotal": 68180.0,
+        "tax": 0.0,
+        "service": null,
+        "discount": 0.0,
+        "total": 75000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "FL-Xmas 30 Off",
+            "quantity": 1.0,
+            "price": 68180.0
+          }
+        ],
+        "subtotal": 68180.0,
+        "tax": 6.818,
+        "service": null,
+        "discount": 0.0,
+        "total": 75000.0
+      }
+    }
+  ]
+}
