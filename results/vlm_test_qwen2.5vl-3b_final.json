@@ -1,0 +1,4513 @@
+{
+  "summary": {
+    "run": "vlm_test_qwen2.5vl-3b_final",
+    "method": "vlm",
+    "model": "qwen2.5vl:3b",
+    "split": "test",
+    "n": 100,
+    "field_f1": 0.0314,
+    "field_precision": 0.7895,
+    "field_recall": 0.016,
+    "item_f1": 0.0274,
+    "total_accuracy": 0.04,
+    "valid_output_rate": 0.04,
+    "repair": true,
+    "repaired_receipts": 0,
+    "flag_precision": 1.0,
+    "flag_recall": 0.9897,
+    "latency_median_s": 5.28,
+    "latency_p95_s": 22.47
+  },
+  "receipts": [
+    {
+      "id": "000",
+      "error": null,
+      "field_f1": 0.5454545454545454,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "llm_s": 25.454878000018653,
+        "total_s": 25.474678600032348
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "TICKET CP",
+            "quantity": null,
+            "price": 60000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": 60000.0,
+        "total": 60000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "-TICKET CP",
+            "quantity": 2.0,
+            "price": 60000.0
+          }
+        ],
+        "subtotal": 60000.0,
+        "tax": 5455.0,
+        "service": null,
+        "discount": 60000.0,
+        "total": 60000.0
+      }
+    },
+    {
+      "id": "001",
+      "error": null,
+      "field_f1": 1.0,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "llm_s": 5.412402499991003,
+        "total_s": 5.414351799990982
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "J.STB PROMO",
+            "quantity": null,
+            "price": 17500.0
+          },
+          {
+            "name": "Y.B.BAT",
+            "quantity": null,
+            "price": 46000.0
+          },
+          {
+            "name": "Y.BASO PROM",
+            "quantity": null,
+            "price": 27500.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 91000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "J.STB PROMO",
+            "quantity": null,
+            "price": 17500.0
+          },
+          {
+            "name": "Y.B.BAT",
+            "quantity": null,
+            "price": 46000.0
+          },
+          {
+            "name": "Y.BASO PROM",
+            "quantity": null,
+            "price": 27500.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 91000.0
+      }
+    },
+    {
+      "id": "002",
+      "error": null,
+      "field_f1": 0.4000000000000001,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": true,
+      "problems": [],
+      "timings": {
+        "llm_s": 5.140990199986845,
+        "total_s": 5.146531600039452
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "HISMINE MT ( L )",
+            "quantity": null,
+            "price": 24000.0
+          },
+          {
+            "name": "COCONUT JELLY ( L )",
+            "quantity": null,
+            "price": 4000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 28000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "JASMINE MT ( L )",
+            "quantity": 1.0,
+            "price": 24000.0
+          }
+        ],
+        "subtotal": 28000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 28000.0
+      }
+    },
+    {
+      "id": "003",
+      "error": null,
+      "field_f1": 0.7499999999999999,
+      "total_ok": true,
+      "flagged": false,
+      "repaired": false,
+      "real_error": false,
+      "problems": [],
+      "timings": {
+        "llm_s": 4.717478200036567,
+        "total_s": 4.722351000003982
+      },
+      "pred": {
+        "items": [
+          {
+            "name": "DONAT GULA",
+            "quantity": null,
+            "price": 11000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 11000.0
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "DONAT GULA",
+            "quantity": 1.0,
+            "price": 11000.0
+          }
+        ],
+        "subtotal": 11000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 11000.0
+      }
+    },
+    {
+      "id": "004",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.20289179997053
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "ICE BLACKCOFFE",
+            "quantity": 2.0,
+            "price": 82000.0
+          },
+          {
+            "name": "AVOCADO COFFEE",
+            "quantity": 1.0,
+            "price": 61000.0
+          },
+          {
+            "name": "CHIKEN KATSU FF",
+            "quantity": 1.0,
+            "price": 51000.0
+          }
+        ],
+        "subtotal": 194000.0,
+        "tax": null,
+        "service": null,
+        "discount": 19400.0,
+        "total": 174600.0
+      }
+    },
+    {
+      "id": "005",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.759964900033083
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TRAD KY TOAST CARTE",
+            "quantity": null,
+            "price": 28182.0
+          }
+        ],
+        "subtotal": 28182.0,
+        "tax": 2818.0,
+        "service": null,
+        "discount": null,
+        "total": 31000.0
+      }
+    },
+    {
+      "id": "006",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.213632700033486
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "EGG TART",
+            "quantity": 1.0,
+            "price": 13000.0
+          },
+          {
+            "name": "CHOCO CUS ARD PASTRY",
+            "quantity": 2.0,
+            "price": 24000.0
+          },
+          {
+            "name": "REDBEAN BREAD",
+            "quantity": 1.0,
+            "price": 9000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 46000.0
+      }
+    },
+    {
+      "id": "007",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.4793672999949194
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kupon 15",
+            "quantity": null,
+            "price": 100000.0
+          }
+        ],
+        "subtotal": 100909.0,
+        "tax": 10091.0,
+        "service": null,
+        "discount": null,
+        "total": 111000.0
+      }
+    },
+    {
+      "id": "008",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.146135099988896
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[REG] BLACK SAKURA",
+            "quantity": 1.0,
+            "price": 45455.0
+          }
+        ],
+        "subtotal": 45455.0,
+        "tax": 4545.0,
+        "service": null,
+        "discount": null,
+        "total": 50000.0
+      }
+    },
+    {
+      "id": "009",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.392365399980918
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Bumbu Kaldu Ayam 1",
+            "quantity": null,
+            "price": 36000.0
+          }
+        ],
+        "subtotal": 36000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "010",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.4678565000067465
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CINNAMON SUGAR",
+            "quantity": 1.0,
+            "price": 17000.0
+          }
+        ],
+        "subtotal": 17000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 17000.0
+      }
+    },
+    {
+      "id": "011",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.536105900013354
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BANABERRY FRESH CREAM CAK",
+            "quantity": 1.0,
+            "price": 230000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 230000.0
+      }
+    },
+    {
+      "id": "012",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.469573599984869
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BLUS WANITA",
+            "quantity": 1.0,
+            "price": null
+          },
+          {
+            "name": "SHOPPING BAG",
+            "quantity": 1.0,
+            "price": null
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 120000.0
+      }
+    },
+    {
+      "id": "013",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.168880100012757
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BASO KUAH",
+            "quantity": 1.0,
+            "price": 43636.0
+          },
+          {
+            "name": "A.MINERAL GELAS",
+            "quantity": 1.0,
+            "price": 3000.0
+          }
+        ],
+        "subtotal": 4663646636.0,
+        "tax": 4664.0,
+        "service": null,
+        "discount": null,
+        "total": 51300.0
+      }
+    },
+    {
+      "id": "014",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.5708888999652117
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "RedVelvet Cheese Slc",
+            "quantity": 1.0,
+            "price": 38000.0
+          },
+          {
+            "name": "Chicken Baked Rice",
+            "quantity": 1.0,
+            "price": 55000.0
+          },
+          {
+            "name": "Fish n Chips",
+            "quantity": 1.0,
+            "price": 65000.0
+          },
+          {
+            "name": "Mushroom Soup",
+            "quantity": 1.0,
+            "price": 35000.0
+          },
+          {
+            "name": "Chamomile",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Iced Tea",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": 238000.0,
+        "tax": 25585.0,
+        "service": 17850.0,
+        "discount": null,
+        "total": 281435.0
+      }
+    },
+    {
+      "id": "015",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.45641230000183
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Lemon Tea (L)",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Caramel Small",
+            "quantity": 1.0,
+            "price": 38000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 63000.0
+      }
+    },
+    {
+      "id": "016",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.173891499987803
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[LG] BLACK SAKURA",
+            "quantity": 1.0,
+            "price": 59091.0
+          },
+          {
+            "name": "IVINERAL WATER (bundling) 5k",
+            "quantity": 1.0,
+            "price": 4545.0
+          }
+        ],
+        "subtotal": 63636.0,
+        "tax": 6364.0,
+        "service": null,
+        "discount": null,
+        "total": 70000.0
+      }
+    },
+    {
+      "id": "017",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.222740800003521
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Goblin's Mace",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Mozarella Hot Dog",
+            "quantity": 2.0,
+            "price": 38000.0
+          },
+          {
+            "name": "Chili Pepper Croquette",
+            "quantity": 1.0,
+            "price": 14000.0
+          },
+          {
+            "name": "Cheese Croquette",
+            "quantity": 1.0,
+            "price": 14000.0
+          },
+          {
+            "name": "Plastik Amook",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "Plastik Putih Take Away",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": 91000.0,
+        "tax": null,
+        "service": null,
+        "discount": 0.0,
+        "total": 91000.0
+      }
+    },
+    {
+      "id": "018",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.436186600010842
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Propolis Cair",
+            "quantity": 1.0,
+            "price": 156000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 156000.0
+      }
+    },
+    {
+      "id": "019",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.457297699991614
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "AMBUSH DBL CHS",
+            "quantity": 4.0,
+            "price": 60000.0
+          },
+          {
+            "name": "AMBUSH CHS BUR",
+            "quantity": 10.0,
+            "price": 100000.0
+          }
+        ],
+        "subtotal": 160000.0,
+        "tax": 16000.0,
+        "service": null,
+        "discount": null,
+        "total": 176000.0
+      }
+    },
+    {
+      "id": "020",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.11579619999975
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "cashew nuts chkn",
+            "quantity": 1.0,
+            "price": 64500.0
+          },
+          {
+            "name": "garlic pepper beef",
+            "quantity": 1.0,
+            "price": 79500.0
+          },
+          {
+            "name": "red curry beef",
+            "quantity": 1.0,
+            "price": 69500.0
+          },
+          {
+            "name": "phad thai",
+            "quantity": 1.0,
+            "price": 64500.0
+          },
+          {
+            "name": "steamed rice",
+            "quantity": 4.0,
+            "price": 47600.0
+          }
+        ],
+        "subtotal": 325600.0,
+        "tax": 34351.0,
+        "service": 17908.0,
+        "discount": null,
+        "total": 377859.0
+      }
+    },
+    {
+      "id": "021",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.271257899992634
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "NASI GOR SFD TLR",
+            "quantity": 1.0,
+            "price": 35000.0
+          },
+          {
+            "name": "ES TEH TAWAR",
+            "quantity": 1.0,
+            "price": 3000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 38000.0
+      }
+    },
+    {
+      "id": "022",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.948389499972109
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[MD] SOFT STEAMED CHEESEC",
+            "quantity": 2.0,
+            "price": 20000.0
+          },
+          {
+            "name": "[MD] SOFT STEAMED CHOCOCA",
+            "quantity": 2.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "023",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.063797499984503
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TWIST DONUT",
+            "quantity": 6.0,
+            "price": 54000.0
+          },
+          {
+            "name": "REDBEAN BREAD",
+            "quantity": 1.0,
+            "price": 9000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 63000.0
+      }
+    },
+    {
+      "id": "024",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.444463299994823
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "5001-Corn Flakes Cookies",
+            "quantity": 1.0,
+            "price": 56000.0
+          },
+          {
+            "name": "5003-Chokoreto Cookies",
+            "quantity": 1.0,
+            "price": 62000.0
+          },
+          {
+            "name": "6002-Plastic Bag Medium",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 118000.0
+      }
+    },
+    {
+      "id": "025",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.15034699998796
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TWIST STRAWBERRY DONUT",
+            "quantity": 1.0,
+            "price": 10000.0
+          },
+          {
+            "name": "TLJ CROQUETTE",
+            "quantity": 1.0,
+            "price": 17000.0
+          },
+          {
+            "name": "POTATO PEPPER BAGEL",
+            "quantity": 1.0,
+            "price": 16000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 43000.0
+      }
+    },
+    {
+      "id": "026",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.531412300013471
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Nasi Cap Cay Porsi B esar",
+            "quantity": 1.0,
+            "price": 65000.0
+          },
+          {
+            "name": "Teh Tawar",
+            "quantity": 2.0,
+            "price": null
+          },
+          {
+            "name": "Fu Yung Hai",
+            "quantity": 1.0,
+            "price": 65000.0
+          }
+        ],
+        "subtotal": 138000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 138000.0
+      }
+    },
+    {
+      "id": "027",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.047640900011174
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PKT AYAM",
+            "quantity": null,
+            "price": 33000.0
+          },
+          {
+            "name": "GULAI OTAK",
+            "quantity": null,
+            "price": 23000.0
+          }
+        ],
+        "subtotal": 56000.0,
+        "tax": 5600.0,
+        "service": null,
+        "discount": null,
+        "total": 61600.0
+      }
+    },
+    {
+      "id": "028",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 8.488485699985176
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "SAMGYOPSAL",
+            "quantity": 2.0,
+            "price": 194000.0
+          },
+          {
+            "name": "SUL LUNG TANG",
+            "quantity": 1.0,
+            "price": 75000.0
+          },
+          {
+            "name": "MAKOLI",
+            "quantity": 1.0,
+            "price": 100000.0
+          }
+        ],
+        "subtotal": 369000.0,
+        "tax": 38745.0,
+        "service": 18450.0,
+        "discount": 0.0,
+        "total": 426195.0
+      }
+    },
+    {
+      "id": "029",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.982028400001582
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "COLD OCHA",
+            "quantity": 1.0,
+            "price": 10909.0
+          },
+          {
+            "name": "BCA PROMO",
+            "quantity": 1.0,
+            "price": 54455.0
+          },
+          {
+            "name": "SKEWERED SHUMAI",
+            "quantity": 1.0,
+            "price": 12727.0
+          },
+          {
+            "name": "SKEWERED TOFU ROLL",
+            "quantity": 1.0,
+            "price": 12727.0
+          },
+          {
+            "name": "EBI TEMPURA",
+            "quantity": 1.0,
+            "price": 13636.0
+          },
+          {
+            "name": "KITSUNE UDON (KIDS)",
+            "quantity": 1.0,
+            "price": 28182.0
+          }
+        ],
+        "subtotal": 132636.0,
+        "tax": 13264.0,
+        "service": null,
+        "discount": null,
+        "total": 145900.0
+      }
+    },
+    {
+      "id": "030",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.069051300000865
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kupon 3",
+            "quantity": null,
+            "price": 28636.0
+          }
+        ],
+        "subtotal": 28636.0,
+        "tax": 2864.0,
+        "service": null,
+        "discount": null,
+        "total": 31500.0
+      }
+    },
+    {
+      "id": "031",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.9846633999841288
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "SALMON PESTO",
+            "quantity": 1.0,
+            "price": 85500.0
+          },
+          {
+            "name": "SALMON PESTO",
+            "quantity": 1.0,
+            "price": 85500.0
+          }
+        ],
+        "subtotal": 85500.0,
+        "tax": 18126.0,
+        "service": 10260.0,
+        "discount": null,
+        "total": 113886.0
+      }
+    },
+    {
+      "id": "032",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.583926399995107
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "THAI ICED GREEN TEA",
+            "quantity": 1.0,
+            "price": 24000.0
+          }
+        ],
+        "subtotal": 24000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 24000.0
+      }
+    },
+    {
+      "id": "033",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.466417999996338
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "GRILLED BABY POTATO (R",
+            "quantity": 1.0,
+            "price": 50500.0
+          },
+          {
+            "name": "HOT TUNA",
+            "quantity": 1.0,
+            "price": 67000.0
+          },
+          {
+            "name": "HOT TUNA",
+            "quantity": 1.0,
+            "price": 67000.0
+          }
+        ],
+        "subtotal": 117500.0,
+        "tax": 19557.0,
+        "service": 11070.0,
+        "discount": null,
+        "total": 148127.0
+      }
+    },
+    {
+      "id": "034",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.275262199982535
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Ash Chick Sambal Matah",
+            "quantity": 5.0,
+            "price": 75000.0
+          },
+          {
+            "name": "Jamur Goreng",
+            "quantity": 2.0,
+            "price": 10000.0
+          }
+        ],
+        "subtotal": 85000.0,
+        "tax": 8500.0,
+        "service": null,
+        "discount": null,
+        "total": 93500.0
+      }
+    },
+    {
+      "id": "035",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.001665299991146
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TWIST DONUT",
+            "quantity": 2.0,
+            "price": 18000.0
+          },
+          {
+            "name": "BANANA DONUT",
+            "quantity": 1.0,
+            "price": 11000.0
+          },
+          {
+            "name": "CREAMCHEESE BREAD",
+            "quantity": 1.0,
+            "price": 13000.0
+          },
+          {
+            "name": "FRANKFRUT SAUSAGE ROLL",
+            "quantity": 1.0,
+            "price": 12000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 54000.0
+      }
+    },
+    {
+      "id": "036",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.9053715000045486
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XXL Crispy Chicken",
+            "quantity": 1.0,
+            "price": 40000.0
+          }
+        ],
+        "subtotal": 40000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "037",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.431683800008614
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Popcorn Salt (S)",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "038",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 3.000832099991385
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XLB Org Pork 10x",
+            "quantity": 1.0,
+            "price": 78000.0
+          },
+          {
+            "name": "Sicito Babi",
+            "quantity": 1.0,
+            "price": 65000.0
+          },
+          {
+            "name": "Hotplate Tahu",
+            "quantity": 1.0,
+            "price": 58000.0
+          },
+          {
+            "name": "DF Fish Fillet Garlc",
+            "quantity": 1.0,
+            "price": 108000.0
+          },
+          {
+            "name": "LM Pork Belly",
+            "quantity": 1.0,
+            "price": 88000.0
+          },
+          {
+            "name": "Siew Mai",
+            "quantity": 1.0,
+            "price": 38800.0
+          },
+          {
+            "name": "Kwan Yin Cup",
+            "quantity": 5.0,
+            "price": 50000.0
+          },
+          {
+            "name": "Herbal Jelly",
+            "quantity": 1.0,
+            "price": 38000.0
+          },
+          {
+            "name": "Onde-Onde",
+            "quantity": 1.0,
+            "price": 38000.0
+          }
+        ],
+        "subtotal": 561800.0,
+        "tax": 60394.0,
+        "service": 42135.0,
+        "discount": null,
+        "total": 664329.0
+      }
+    },
+    {
+      "id": "039",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.008377000049222
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "LUNCH BOX 3P SET W/RED BAG & SP00 N.",
+            "quantity": 8.0,
+            "price": 1944000.0
+          },
+          {
+            "name": "RICE CASE 7L W/CUP",
+            "quantity": 5.0,
+            "price": 975000.0
+          },
+          {
+            "name": "LUNCH BOX 3P SET W/BLACK BAG & SP OON",
+            "quantity": 4.0,
+            "price": 972000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "040",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.272944200027268
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Snack Lestari All",
+            "quantity": 2.0,
+            "price": 54000.0
+          },
+          {
+            "name": "Bakery Aneka Sisir Banana,Pizza,yoko,Mar mer,Daging,abon,keju,cokelat,dll",
+            "quantity": 2.0,
+            "price": 14000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 68000.0
+      }
+    },
+    {
+      "id": "041",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.2937763999798335
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Chicken Maryland",
+            "quantity": null,
+            "price": 47619.0
+          },
+          {
+            "name": "Cappucino (Hot/Iced)",
+            "quantity": null,
+            "price": 30303.0
+          },
+          {
+            "name": "Naga Lychee Juice",
+            "quantity": null,
+            "price": 34632.0
+          },
+          {
+            "name": "Cafe Latte",
+            "quantity": null,
+            "price": 30303.0
+          },
+          {
+            "name": "Hot Chocolate Marshmallo",
+            "quantity": null,
+            "price": 30303.0
+          },
+          {
+            "name": "Chicken Cesar Salad",
+            "quantity": null,
+            "price": 43290.0
+          },
+          {
+            "name": "Mineral Water",
+            "quantity": null,
+            "price": 12987.0
+          },
+          {
+            "name": "Mineral Water",
+            "quantity": null,
+            "price": 12987.0
+          },
+          {
+            "name": "Lychee/Peach/Lemon/Mango",
+            "quantity": null,
+            "price": 25974.0
+          },
+          {
+            "name": "Chicken Maryland",
+            "quantity": null,
+            "price": 47619.0
+          }
+        ],
+        "subtotal": 316017.0,
+        "tax": null,
+        "service": 48982.68,
+        "discount": null,
+        "total": 365000.0
+      }
+    },
+    {
+      "id": "042",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.584998500009533
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Chicken HCC. 1Pcs",
+            "quantity": 1.0,
+            "price": 15000.0
+          }
+        ],
+        "subtotal": 15000.0,
+        "tax": 1500.0,
+        "service": null,
+        "discount": null,
+        "total": 16500.0
+      }
+    },
+    {
+      "id": "043",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.874468899972271
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Cheese Tart",
+            "quantity": 6.0,
+            "price": 165000.0
+          }
+        ],
+        "subtotal": 165000.0,
+        "tax": 15000.0,
+        "service": null,
+        "discount": null,
+        "total": 165000.0
+      }
+    },
+    {
+      "id": "044",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.0804332999978215
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Combo 1",
+            "quantity": 1.0,
+            "price": 30000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 30000.0
+      }
+    },
+    {
+      "id": "045",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.0798474999610335
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Lemon Tea (L).",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Mike & Ike Original",
+            "quantity": 1.0,
+            "price": 28000.0
+          },
+          {
+            "name": "Mike & Berry",
+            "quantity": 1.0,
+            "price": 28000.0
+          },
+          {
+            "name": "Roti Keju Manis.",
+            "quantity": 1.0,
+            "price": 7000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 88000.0
+      }
+    },
+    {
+      "id": "046",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.11377250001533
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "S-Bubble Milk Tea",
+            "quantity": 1.0,
+            "price": 20000.0
+          },
+          {
+            "name": "S-Caramel Milk Tea",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "047",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.0590160000137985
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "COPIA 1 /GB",
+            "quantity": 1.0,
+            "price": 45000.0
+          },
+          {
+            "name": "PLASTIC BAG RED CENTRAL SI",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "COPIA 1 /GB",
+            "quantity": 1.0,
+            "price": 18000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": 0.0,
+        "total": 63000.0
+      }
+    },
+    {
+      "id": "048",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.999663800001144
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "S-Hazelnut KOI Cafe",
+            "quantity": 1.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": 22728.0,
+        "tax": 2272.0,
+        "service": null,
+        "discount": null,
+        "total": 25000.0
+      }
+    },
+    {
+      "id": "049",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.477572800009511
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Ptgs Eggtart",
+            "quantity": 1.0,
+            "price": 12000.0
+          },
+          {
+            "name": "Choco Melt",
+            "quantity": 1.0,
+            "price": 11000.0
+          }
+        ],
+        "subtotal": 23000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 23000.0
+      }
+    },
+    {
+      "id": "050",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.066417600028217
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Superice Cauburry",
+            "quantity": 1.0,
+            "price": 17727.0
+          }
+        ],
+        "subtotal": 17727.0,
+        "tax": 1773.0,
+        "service": null,
+        "discount": null,
+        "total": 19500.0
+      }
+    },
+    {
+      "id": "051",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.660671799967531
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "(TA) NASI GRG TERI MEDAN",
+            "quantity": 4.0,
+            "price": 165460.0
+          },
+          {
+            "name": "(TA) BIHUN GORENG SEAFOOD",
+            "quantity": 1.0,
+            "price": 40456.0
+          },
+          {
+            "name": "(TA) KWETIAW SEAFOOD SIRAM",
+            "quantity": 1.0,
+            "price": 42274.0
+          },
+          {
+            "name": "(TA) NASI GORENG",
+            "quantity": 2.0,
+            "price": 55456.0
+          }
+        ],
+        "subtotal": 303646.0,
+        "tax": 30365.0,
+        "service": null,
+        "discount": null,
+        "total": 334000.0
+      }
+    },
+    {
+      "id": "052",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.132564599975012
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "THAI ICED TEA",
+            "quantity": 1.0,
+            "price": 20000.0
+          },
+          {
+            "name": "THAI ICED TEA",
+            "quantity": 1.0,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": 40000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "053",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.0513401000062
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Pecel Komplit + Nasi",
+            "quantity": 1.0,
+            "price": 42000.0
+          },
+          {
+            "name": "SOTO KUDUS",
+            "quantity": 1.0,
+            "price": 47000.0
+          },
+          {
+            "name": "Mineral Water",
+            "quantity": 2.0,
+            "price": 18000.0
+          }
+        ],
+        "subtotal": 107000.0,
+        "tax": 11235.0,
+        "service": 5350.0,
+        "discount": null,
+        "total": 123585.0
+      }
+    },
+    {
+      "id": "054",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.04443289997289
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "KACANG MERAH",
+            "quantity": null,
+            "price": 10000.0
+          }
+        ],
+        "subtotal": 10000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 10000.0
+      }
+    },
+    {
+      "id": "055",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.998004499997478
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "APPLE CINNAMON PASTRY",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "ROYAL CHEESE TART",
+            "quantity": 2.0,
+            "price": 32000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 54000.0
+      }
+    },
+    {
+      "id": "056",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 8.340045499964617
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "AIR MINERAL",
+            "quantity": null,
+            "price": 8181.0
+          }
+        ],
+        "subtotal": 8181.0,
+        "tax": 818.0,
+        "service": null,
+        "discount": null,
+        "total": 8999.0
+      }
+    },
+    {
+      "id": "057",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.375473300053272
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "ICED TT",
+            "quantity": null,
+            "price": 20000.0
+          },
+          {
+            "name": "ICED GT",
+            "quantity": null,
+            "price": 22000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "058",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.417386599991005
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PHO BO TAI",
+            "quantity": 1.0,
+            "price": 55000.0
+          }
+        ],
+        "subtotal": 55000.0,
+        "tax": 5500.0,
+        "service": null,
+        "discount": null,
+        "total": 60500.0
+      }
+    },
+    {
+      "id": "059",
+      "error": "ExtractionError: LLM call failed: request (4338 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 3.24283269996522
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Tahu Isi",
+            "quantity": 2.0,
+            "price": 78000.0
+          },
+          {
+            "name": "Tea",
+            "quantity": 5.0,
+            "price": 30000.0
+          },
+          {
+            "name": "Kepiting 7-8.4ons - Chilly 0.7 1",
+            "quantity": 1.0,
+            "price": 297490.0
+          },
+          {
+            "name": "Udang Telur Asin - Regular",
+            "quantity": 1.0,
+            "price": 47500.0
+          },
+          {
+            "name": "Kailan 2 Rasa",
+            "quantity": 1.0,
+            "price": 45000.0
+          },
+          {
+            "name": "Mantau - 2 pcs",
+            "quantity": 1.0,
+            "price": 25000.0
+          },
+          {
+            "name": "Sweet Tea",
+            "quantity": 2.0,
+            "price": 16000.0
+          },
+          {
+            "name": "Nasi Putih",
+            "quantity": 7.0,
+            "price": 42000.0
+          },
+          {
+            "name": "Mantau - 3 pcs",
+            "quantity": 1.0,
+            "price": 37500.0
+          }
+        ],
+        "subtotal": 618490.0,
+        "tax": 61849.0,
+        "service": null,
+        "discount": null,
+        "total": 680500.0
+      }
+    },
+    {
+      "id": "060",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.651833200012334
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Topping Milo Sparkle (untuk 1 Po rsi)",
+            "quantity": 1.0,
+            "price": 1250.0
+          },
+          {
+            "name": "Bola Ubi Mini Original (14 Pcs )",
+            "quantity": 2.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": 26250.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 26250.0
+      }
+    },
+    {
+      "id": "061",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.466619300015736
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TALAM UNGU",
+            "quantity": 1.0,
+            "price": 6500.0
+          },
+          {
+            "name": "AREM - AREM",
+            "quantity": 1.0,
+            "price": 8000.0
+          },
+          {
+            "name": "LEMPER",
+            "quantity": 2.0,
+            "price": 18000.0
+          },
+          {
+            "name": "MIKA SEDANG",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "PLASTIK KECIL",
+            "quantity": 1.0,
+            "price": 0.0
+          },
+          {
+            "name": "TEH KOTAK",
+            "quantity": 1.0,
+            "price": 5000.0
+          }
+        ],
+        "subtotal": 24500.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 24500.0
+      }
+    },
+    {
+      "id": "062",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.232235300005414
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XXI Java Tea (M)",
+            "quantity": 1.0,
+            "price": 18000.0
+          },
+          {
+            "name": "Combo 2",
+            "quantity": 1.0,
+            "price": 30000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 48000.0
+      }
+    },
+    {
+      "id": "063",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.715667799988296
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kopi Susu Kampung.",
+            "quantity": 1.0,
+            "price": 19000.0
+          },
+          {
+            "name": "Kopi Susu Kampung.",
+            "quantity": 2.0,
+            "price": 38000.0
+          }
+        ],
+        "subtotal": 57000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 57000.0
+      }
+    },
+    {
+      "id": "064",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 8.370095500024036
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "SINGLE SCOOP",
+            "quantity": null,
+            "price": 16000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 16000.0
+      }
+    },
+    {
+      "id": "065",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 7.209018299996387
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Bubur Polos + Telur",
+            "quantity": 1.0,
+            "price": 13000.0
+          }
+        ],
+        "subtotal": 13000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 13000.0
+      }
+    },
+    {
+      "id": "066",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.181673000042792
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PILLOW DURIA",
+            "quantity": null,
+            "price": 36364.0
+          },
+          {
+            "name": "PLASTIK 25",
+            "quantity": null,
+            "price": 0.0
+          }
+        ],
+        "subtotal": 36364.0,
+        "tax": 3636.0,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "067",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.361292900051922
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CHEESE JOHN",
+            "quantity": 1.0,
+            "price": 9500.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 9500.0
+      }
+    },
+    {
+      "id": "068",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.467811000009533
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "ICED TT",
+            "quantity": null,
+            "price": 20000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 20000.0
+      }
+    },
+    {
+      "id": "069",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.740154500002973
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "[MD] SOFT MORNING ROLL",
+            "quantity": 1.0,
+            "price": 18000.0
+          },
+          {
+            "name": "REAL HONEY PANCAKE BREAD",
+            "quantity": 2.0,
+            "price": 20000.0
+          },
+          {
+            "name": "CUSTARD BRIOCHE",
+            "quantity": 4.0,
+            "price": 36000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 74000.0
+      }
+    },
+    {
+      "id": "070",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 7.238782399974298
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "UDANG RE",
+            "quantity": 2.0,
+            "price": 432000.0
+          },
+          {
+            "name": "=*LARGE*==",
+            "quantity": 2.0,
+            "price": null
+          },
+          {
+            "name": "AYM GR JUN NJAN",
+            "quantity": 1.0,
+            "price": 108000.0
+          },
+          {
+            "name": "SAPO TH SEAFOOD",
+            "quantity": 1.0,
+            "price": 172000.0
+          },
+          {
+            "name": "POCAI 3",
+            "quantity": 2.0,
+            "price": 222000.0
+          },
+          {
+            "name": "=*MEDIUM*=",
+            "quantity": 2.0,
+            "price": null
+          },
+          {
+            "name": "GURAME FILLET M",
+            "quantity": 1.0,
+            "price": 163000.0
+          },
+          {
+            "name": "BIHUN GORENG JJ",
+            "quantity": 1.0,
+            "price": 116000.0
+          },
+          {
+            "name": "ICED TEA",
+            "quantity": 5.0,
+            "price": 60000.0
+          },
+          {
+            "name": "NASI PUTIH",
+            "quantity": 7.0,
+            "price": 70000.0
+          }
+        ],
+        "subtotal": 1343000.0,
+        "tax": 142358.0,
+        "service": 80580.0,
+        "discount": null,
+        "total": 1565938.0
+      }
+    },
+    {
+      "id": "071",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.411151200009044
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Cuka Apel Tetes",
+            "quantity": 1.0,
+            "price": 198000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 198000.0
+      }
+    },
+    {
+      "id": "072",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.059501699986868
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Choco Devil",
+            "quantity": 1.0,
+            "price": 15909.0
+          }
+        ],
+        "subtotal": 15909.0,
+        "tax": 1591.0,
+        "service": null,
+        "discount": null,
+        "total": 17500.0
+      }
+    },
+    {
+      "id": "073",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.058054900029674
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "1001-Choco Bun",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "6001-Plastic Bag Small",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 22000.0
+      }
+    },
+    {
+      "id": "074",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.8645824000122957
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BLACKCURRANT",
+            "quantity": 1.0,
+            "price": 32000.0
+          },
+          {
+            "name": "SPRITE",
+            "quantity": 1.0,
+            "price": 32000.0
+          },
+          {
+            "name": "GRILLED CALAMARI",
+            "quantity": 1.0,
+            "price": 85000.0
+          },
+          {
+            "name": "DINE FOR 2",
+            "quantity": 1.0,
+            "price": 129000.0
+          }
+        ],
+        "subtotal": 278000.0,
+        "tax": 30024.0,
+        "service": 22240.0,
+        "discount": null,
+        "total": 330264.0
+      }
+    },
+    {
+      "id": "075",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.350174300023355
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CHOCO PUFF",
+            "quantity": 1.0,
+            "price": 29091.0
+          },
+          {
+            "name": "CREAMY BEEF CLS FTC",
+            "quantity": 1.0,
+            "price": 42727.0
+          },
+          {
+            "name": "NEW ORIENTAL CHK RICE",
+            "quantity": 1.0,
+            "price": 34545.0
+          },
+          {
+            "name": "LIPTON PITCHER",
+            "quantity": 1.0,
+            "price": 54545.0
+          },
+          {
+            "name": "SC/P SUPER SUPREME",
+            "quantity": 1.0,
+            "price": 47273.0
+          },
+          {
+            "name": "CB/P BLACK PEPP BEEF",
+            "quantity": 1.0,
+            "price": 48182.0
+          }
+        ],
+        "subtotal": 256363.0,
+        "tax": 25637.0,
+        "service": null,
+        "discount": null,
+        "total": 282000.0
+      }
+    },
+    {
+      "id": "076",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.071184500004165
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BASO TAHU",
+            "quantity": null,
+            "price": 46000.0
+          },
+          {
+            "name": "NASI PUTIH",
+            "quantity": null,
+            "price": 6000.0
+          },
+          {
+            "name": "BASO TAHU",
+            "quantity": null,
+            "price": 46000.0
+          },
+          {
+            "name": "NASI PUTIH",
+            "quantity": 2.0,
+            "price": 12000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      }
+    },
+    {
+      "id": "077",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.70101960003376
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TRIPPLE CHEESE",
+            "quantity": 1.0,
+            "price": 17000.0
+          }
+        ],
+        "subtotal": 17000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 17000.0
+      }
+    },
+    {
+      "id": "078",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.6712667999672703
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Lemon Tea (L)",
+            "quantity": 1.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 30000.0
+      }
+    },
+    {
+      "id": "079",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.4270544000319205
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "1001-Choco Bun",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "6001-Plastic Bag Small",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 22000.0
+      }
+    },
+    {
+      "id": "080",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.3156405000481755
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Viet Milk Coffee",
+            "quantity": 1.0,
+            "price": 25000.0
+          }
+        ],
+        "subtotal": 25000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 25000.0
+      }
+    },
+    {
+      "id": "081",
+      "error": "ExtractionError: LLM call failed: request (4403 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.6915029999800026
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "3002-Kyoto Choco Mochi",
+            "quantity": 2.0,
+            "price": 28000.0
+          },
+          {
+            "name": "1001-Choco Bun",
+            "quantity": 1.0,
+            "price": 22000.0
+          },
+          {
+            "name": "6001-Plastic Bag Small",
+            "quantity": 1.0,
+            "price": 0.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 50000.0
+      }
+    },
+    {
+      "id": "082",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.139126599999145
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Chocolate Log Cake",
+            "quantity": 1.0,
+            "price": 115000.0
+          },
+          {
+            "name": "Snowman Cake Chocolate",
+            "quantity": 1.0,
+            "price": 60000.0
+          },
+          {
+            "name": "Strawberry Log Cake",
+            "quantity": 2.0,
+            "price": 210000.0
+          }
+        ],
+        "subtotal": 385000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 385000.0
+      }
+    },
+    {
+      "id": "083",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.027835299959406
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "COOKIES AND CREAM",
+            "quantity": 1.0,
+            "price": 20909.0
+          }
+        ],
+        "subtotal": 20909.0,
+        "tax": 2091.0,
+        "service": null,
+        "discount": null,
+        "total": 23000.0
+      }
+    },
+    {
+      "id": "084",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.352641200006474
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Kroket",
+            "quantity": 1.0,
+            "price": 12000.0
+          },
+          {
+            "name": "Arem Arem",
+            "quantity": 2.0,
+            "price": 24000.0
+          }
+        ],
+        "subtotal": 36000.0,
+        "tax": 3600.0,
+        "service": null,
+        "discount": null,
+        "total": 39600.0
+      }
+    },
+    {
+      "id": "085",
+      "error": "ExtractionError: LLM call failed: request (4338 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.4969317999784835
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Nasi Putih",
+            "quantity": 3.0,
+            "price": 30000.0
+          },
+          {
+            "name": "Nasi Tambah",
+            "quantity": 1.0,
+            "price": 7000.0
+          },
+          {
+            "name": "Ayam Pop",
+            "quantity": 2.0,
+            "price": 40000.0
+          },
+          {
+            "name": "Samabal SP",
+            "quantity": 1.0,
+            "price": 11000.0
+          },
+          {
+            "name": "Sambal Gabus Asin Cb",
+            "quantity": 1.0,
+            "price": 18000.0
+          },
+          {
+            "name": "Kerupuk Kuah",
+            "quantity": 1.0,
+            "price": 15000.0
+          },
+          {
+            "name": "Ikan Bawal Besa",
+            "quantity": 1.0,
+            "price": 28500.0
+          },
+          {
+            "name": "Telur Dadar",
+            "quantity": 1.0,
+            "price": 10000.0
+          },
+          {
+            "name": "Teh Es",
+            "quantity": 1.0,
+            "price": 7000.0
+          },
+          {
+            "name": "Teh Manis",
+            "quantity": 1.0,
+            "price": 9000.0
+          },
+          {
+            "name": "Es Batu",
+            "quantity": 1.0,
+            "price": 4000.0
+          }
+        ],
+        "subtotal": 179500.0,
+        "tax": 17950.0,
+        "service": null,
+        "discount": null,
+        "total": 197450.0
+      }
+    },
+    {
+      "id": "086",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.43034429999534
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "Cheezemania",
+            "quantity": 1.0,
+            "price": 9500.0
+          },
+          {
+            "name": "Mamamia",
+            "quantity": 1.0,
+            "price": 12500.0
+          }
+        ],
+        "subtotal": 22000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 22000.0
+      }
+    },
+    {
+      "id": "087",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.025819400034379
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "PHOTAI CHIN",
+            "quantity": 1.0,
+            "price": 36500.0
+          }
+        ],
+        "subtotal": 36500.0,
+        "tax": 3650.0,
+        "service": null,
+        "discount": null,
+        "total": 40150.0
+      }
+    },
+    {
+      "id": "088",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.141775899974164
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "STIX ECLAIRS",
+            "quantity": 1.0,
+            "price": 19000.0
+          },
+          {
+            "name": "ALMOND CREAM CHEESE",
+            "quantity": 1.0,
+            "price": 28000.0
+          }
+        ],
+        "subtotal": 47000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 47000.0
+      }
+    },
+    {
+      "id": "089",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.0398736000061035
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "XXL Crispy Chicken",
+            "quantity": 1.0,
+            "price": 40000.0
+          }
+        ],
+        "subtotal": 40000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 40000.0
+      }
+    },
+    {
+      "id": "090",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 7.251795899996068
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "CIRENG PANDAWA",
+            "quantity": 1.0,
+            "price": 26818.0
+          }
+        ],
+        "subtotal": 26818.0,
+        "tax": 2681.0,
+        "service": null,
+        "discount": null,
+        "total": 29500.0
+      }
+    },
+    {
+      "id": "091",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.293737999978475
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BAKSO BNGKS",
+            "quantity": 1.0,
+            "price": 15000.0
+          },
+          {
+            "name": "GORENGAN",
+            "quantity": 6.0,
+            "price": 6000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 21000.0
+      }
+    },
+    {
+      "id": "092",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.406601800001226
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "- TICKET CP",
+            "quantity": 4.0,
+            "price": 240000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 240000.0
+      }
+    },
+    {
+      "id": "093",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.983544999966398
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "THAI ICED TEA (L)",
+            "quantity": 1.0,
+            "price": 16363.0
+          }
+        ],
+        "subtotal": 16363.0,
+        "tax": 1636.0,
+        "service": null,
+        "discount": null,
+        "total": 17999.0
+      }
+    },
+    {
+      "id": "094",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.001972500002012
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "TAHU GORENG",
+            "quantity": 1.0,
+            "price": 28000.0
+          },
+          {
+            "name": "CAKWE",
+            "quantity": 1.0,
+            "price": 17000.0
+          },
+          {
+            "name": "PHO TAI CHIN(R)",
+            "quantity": 1.0,
+            "price": 63000.0
+          },
+          {
+            "name": "TEA",
+            "quantity": 1.0,
+            "price": 11000.0
+          }
+        ],
+        "subtotal": 119000.0,
+        "tax": 12733.0,
+        "service": 8330.0,
+        "discount": null,
+        "total": 140063.0
+      }
+    },
+    {
+      "id": "095",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.10116660001222
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BASO TAHU",
+            "quantity": 1.0,
+            "price": 43181.0
+          },
+          {
+            "name": "ES JERUK",
+            "quantity": 1.0,
+            "price": 13000.0
+          }
+        ],
+        "subtotal": 56181.0,
+        "tax": 5618.0,
+        "service": null,
+        "discount": null,
+        "total": 61799.0
+      }
+    },
+    {
+      "id": "096",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.132335099973716
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BBQ Chicken",
+            "quantity": 1.0,
+            "price": 41000.0
+          }
+        ],
+        "subtotal": 41000.0,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 41000.0
+      }
+    },
+    {
+      "id": "097",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 5.325631199986674
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BUBUR GO",
+            "quantity": 2.0,
+            "price": 40000.0
+          },
+          {
+            "name": "PUYUH GO",
+            "quantity": null,
+            "price": 6000.0
+          },
+          {
+            "name": "SATE ATI GO",
+            "quantity": 3.0,
+            "price": 9000.0
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": 55000.0
+      }
+    },
+    {
+      "id": "098",
+      "error": "ExtractionError: LLM call failed: request (4419 tokens) exceeds the available context size (4096 tokens), try increasing it (status code: 400)",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 2.579715700005181
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "BLACK PAPPER MEATBALL PAS",
+            "quantity": 1.0,
+            "price": 79000.0
+          },
+          {
+            "name": "TRUFFLE CREAM",
+            "quantity": 1.0,
+            "price": 77000.0
+          },
+          {
+            "name": "EARL GREY MILK TEA",
+            "quantity": 1.0,
+            "price": 59000.0
+          }
+        ],
+        "subtotal": 215000.0,
+        "tax": 22790.0,
+        "service": 12900.0,
+        "discount": null,
+        "total": 250690.0
+      }
+    },
+    {
+      "id": "099",
+      "error": "ExtractionError: Model output was not valid after a retry: No data received from Ollama stream.",
+      "field_f1": 0.0,
+      "total_ok": false,
+      "flagged": true,
+      "repaired": false,
+      "real_error": true,
+      "problems": [
+        "pipeline error"
+      ],
+      "timings": {
+        "total_s": 6.105531200009864
+      },
+      "pred": {
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "service": null,
+        "discount": null,
+        "total": null
+      },
+      "gt": {
+        "items": [
+          {
+            "name": "FL-Xmas 30 Off",
+            "quantity": 1.0,
+            "price": 68180.0
+          }
+        ],
+        "subtotal": 68180.0,
+        "tax": 6.818,
+        "service": null,
+        "discount": 0.0,
+        "total": 75000.0
+      }
+    }
+  ]
+}

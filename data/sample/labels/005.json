@@ -1,0 +1,32 @@
+{
+  "image": "005.png",
+  "cord_gt_parse": {
+    "menu": {
+      "nm": "LE MINERAL",
+      "cnt": "1.00",
+      "price": "8,000"
+    },
+    "sub_total": {
+      "subtotal_price": "7,273",
+      "tax_price": "727"
+    },
+    "total": {
+      "total_price": "8,000",
+      "cashprice": "8,000"
+    }
+  },
+  "receipt": {
+    "items": [
+      {
+        "name": "LE MINERAL",
+        "quantity": 1.0,
+        "price": 8000.0
+      }
+    ],
+    "subtotal": 7273.0,
+    "tax": 727.0,
+    "service": null,
+    "discount": null,
+    "total": 8000.0
+  }
+}
